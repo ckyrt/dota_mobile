@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Warcraft III Hero Animation Viewer</title>
+  </head>
+  <body>
+    <div id="app">
+      <aside class="panel">
+        <div class="brand">
+          <div class="mark"></div>
+          <div>
+            <h1>Hero Viewer</h1>
+            <p>Warcraft III MDX animation study</p>
+          </div>
+        </div>
+
+        <label>
+          <span>Hero</span>
+          <select id="heroSelect"></select>
+        </label>
+
+        <label>
+          <span>Animation</span>
+          <select id="animationSelect"></select>
+        </label>
+
+        <div class="controls">
+          <button id="playButton" type="button">Play</button>
+          <button id="pauseButton" type="button">Pause</button>
+        </div>
+
+        <dl class="stats">
+          <div>
+            <dt>Model</dt>
+            <dd id="modelPath">-</dd>
+          </div>
+          <div>
+            <dt>Animations</dt>
+            <dd id="animationCount">-</dd>
+          </div>
+          <div>
+            <dt>Textures</dt>
+            <dd id="textureCount">-</dd>
+          </div>
+        </dl>
+      </aside>
+
+      <main class="stage">
+        <canvas id="viewerCanvas"></canvas>
+        <div id="status" class="status">Loading viewer...</div>
+      </main>
+    </div>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>

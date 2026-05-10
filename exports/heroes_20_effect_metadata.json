@@ -1,0 +1,3204 @@
+[
+  {
+    "hero": "Beastmaster",
+    "model": "Units\\Creeps\\Beastmaster\\Beastmaster.mdx",
+    "chunks": {
+      "VERS": 4,
+      "MODL": 372,
+      "SEQS": 1320,
+      "GLBS": 8,
+      "MTLS": 420,
+      "TEXS": 2144,
+      "GEOS": 35484,
+      "GEOA": 416,
+      "BONE": 132628,
+      "HELP": 5252,
+      "ATCH": 3640,
+      "PIVT": 768,
+      "PRE2": 902,
+      "RIBB": 852,
+      "EVTS": 1124,
+      "CLID": 116
+    },
+    "attachments": [
+      {
+        "name": "`",
+        "objectId": 0,
+        "parentId": 39,
+        "flags": 8,
+        "byteSize": 364,
+        "path": ""
+      },
+      {
+        "name": "`",
+        "objectId": 0,
+        "parentId": 40,
+        "flags": 11,
+        "byteSize": 364,
+        "path": ""
+      },
+      {
+        "name": "`",
+        "objectId": 0,
+        "parentId": 41,
+        "flags": 16,
+        "byteSize": 364,
+        "path": ""
+      },
+      {
+        "name": "`",
+        "objectId": 0,
+        "parentId": 42,
+        "flags": 16,
+        "byteSize": 364,
+        "path": ""
+      },
+      {
+        "name": "`",
+        "objectId": 0,
+        "parentId": 43,
+        "flags": 19,
+        "byteSize": 364,
+        "path": ""
+      },
+      {
+        "name": "`",
+        "objectId": 0,
+        "parentId": 44,
+        "flags": 24,
+        "byteSize": 364,
+        "path": ""
+      },
+      {
+        "name": "`",
+        "objectId": 0,
+        "parentId": 45,
+        "flags": 24,
+        "byteSize": 364,
+        "path": ""
+      },
+      {
+        "name": "`",
+        "objectId": 0,
+        "parentId": 46,
+        "flags": 13,
+        "byteSize": 364,
+        "path": ""
+      },
+      {
+        "name": "`",
+        "objectId": 0,
+        "parentId": 47,
+        "flags": 4294967295,
+        "byteSize": 364,
+        "path": ""
+      },
+      {
+        "name": "`",
+        "objectId": 0,
+        "parentId": 48,
+        "flags": 4294967295,
+        "byteSize": 364,
+        "path": ""
+      }
+    ],
+    "particleEmitters": [],
+    "particleEmitters2": [
+      {
+        "name": "¤",
+        "objectId": 0,
+        "parentId": 49,
+        "flags": 24,
+        "byteSize": 451
+      },
+      {
+        "name": "¤",
+        "objectId": 0,
+        "parentId": 50,
+        "flags": 24,
+        "byteSize": 451
+      }
+    ],
+    "ribbonEmitters": [
+      {
+        "name": "Ø",
+        "objectId": 0,
+        "parentId": 51,
+        "flags": 16,
+        "byteSize": 400
+      },
+      {
+        "name": "\f\u0001",
+        "objectId": 0,
+        "parentId": 52,
+        "flags": 24,
+        "byteSize": 452
+      }
+    ],
+    "eventObjects": [
+      {
+        "name": "FPTxFBR1",
+        "objectId": 53,
+        "parentId": -1,
+        "flags": 1024,
+        "byteSize": 96
+      }
+    ],
+    "lights": []
+  },
+  {
+    "hero": "HeroArchMage",
+    "model": "Units\\Human\\HeroArchMage\\HeroArchMage.mdx",
+    "chunks": {
+      "VERS": 4,
+      "MODL": 372,
+      "SEQS": 1320,
+      "GLBS": 4,
+      "MTLS": 172,
+      "TEXS": 1340,
+      "GEOS": 27748,
+      "BONE": 132556,
+      "HELP": 8824,
+      "ATCH": 6000,
+      "PIVT": 984,
+      "PRE2": 1585,
+      "EVTS": 1232,
+      "CLID": 356
+    },
+    "attachments": [
+      {
+        "name": "`",
+        "objectId": 0,
+        "parentId": 49,
+        "flags": 6,
+        "byteSize": 364,
+        "path": ""
+      },
+      {
+        "name": "`",
+        "objectId": 0,
+        "parentId": 50,
+        "flags": 10,
+        "byteSize": 364,
+        "path": ""
+      },
+      {
+        "name": "`",
+        "objectId": 0,
+        "parentId": 51,
+        "flags": 12,
+        "byteSize": 364,
+        "path": ""
+      },
+      {
+        "name": "`",
+        "objectId": 0,
+        "parentId": 52,
+        "flags": 2,
+        "byteSize": 364,
+        "path": ""
+      },
+      {
+        "name": "`",
+        "objectId": 0,
+        "parentId": 53,
+        "flags": 2,
+        "byteSize": 364,
+        "path": ""
+      },
+      {
+        "name": "`",
+        "objectId": 0,
+        "parentId": 54,
+        "flags": 2,
+        "byteSize": 364,
+        "path": ""
+      },
+      {
+        "name": "`",
+        "objectId": 0,
+        "parentId": 55,
+        "flags": 16,
+        "byteSize": 364,
+        "path": ""
+      },
+      {
+        "name": "`",
+        "objectId": 0,
+        "parentId": 56,
+        "flags": 20,
+        "byteSize": 364,
+        "path": ""
+      },
+      {
+        "name": "`",
+        "objectId": 0,
+        "parentId": 57,
+        "flags": 44,
+        "byteSize": 364,
+        "path": ""
+      },
+      {
+        "name": "\u0010\u0001",
+        "objectId": 0,
+        "parentId": 58,
+        "flags": 27,
+        "byteSize": 540,
+        "path": "\u0004\b"
+      },
+      {
+        "name": "`",
+        "objectId": 0,
+        "parentId": 59,
+        "flags": 30,
+        "byteSize": 364,
+        "path": ""
+      },
+      {
+        "name": "`",
+        "objectId": 0,
+        "parentId": 60,
+        "flags": 34,
+        "byteSize": 364,
+        "path": ""
+      },
+      {
+        "name": "`",
+        "objectId": 0,
+        "parentId": 61,
+        "flags": 40,
+        "byteSize": 364,
+        "path": "\u0004\b"
+      },
+      {
+        "name": "`",
+        "objectId": 0,
+        "parentId": 62,
+        "flags": 39,
+        "byteSize": 364,
+        "path": ""
+      },
+      {
+        "name": "`",
+        "objectId": 0,
+        "parentId": 63,
+        "flags": 4294967295,
+        "byteSize": 364,
+        "path": ""
+      },
+      {
+        "name": "`",
+        "objectId": 0,
+        "parentId": 64,
+        "flags": 4294967295,
+        "byteSize": 364,
+        "path": ""
+      }
+    ],
+    "particleEmitters": [],
+    "particleEmitters2": [
+      {
+        "name": "8\u0001",
+        "objectId": 0,
+        "parentId": 65,
+        "flags": 40,
+        "byteSize": 759
+      },
+      {
+        "name": "`",
+        "objectId": 0,
+        "parentId": 66,
+        "flags": 40,
+        "byteSize": 383
+      },
+      {
+        "name": "¤",
+        "objectId": 0,
+        "parentId": 67,
+        "flags": 4294967295,
+        "byteSize": 443
+      }
+    ],
+    "ribbonEmitters": [],
+    "eventObjects": [
+      {
+        "name": "SNDXDAMG",
+        "objectId": 68,
+        "parentId": -1,
+        "flags": 1024,
+        "byteSize": 96
+      }
+    ],
+    "lights": []
+  },
+  {
+    "hero": "HeroBladeMaster",
+    "model": "Units\\Orc\\HeroBladeMaster\\HeroBladeMaster.mdx",
+    "chunks": {
+      "VERS": 4,
+      "MODL": 372,
+      "SEQS": 1848,
+      "GLBS": 32,
+      "MTLS": 620,
+      "TEXS": 2144,
+      "GEOS": 30279,
+      "GEOA": 816,
+      "BONE": 131452,
+      "HELP": 8476,
+      "ATCH": 3496,
+      "PIVT": 1044,
+      "PRE2": 822,
+      "RIBB": 312,
+      "EVTS": 1568,
+      "CLID": 232
+    },
+    "attachments": [
+      {
+        "name": "`",
+        "objectId": 0,
+        "parentId": 59,
+        "flags": 6,
+        "byteSize": 364,
+        "path": ""
+      },
+      {
+        "name": "Ü",
+        "objectId": 0,
+        "parentId": 60,
+        "flags": 7,
+        "byteSize": 528,
+        "path": ""
+      },
+      {
+        "name": "`",
+        "objectId": 0,
+        "parentId": 61,
+        "flags": 13,
+        "byteSize": 364,
+        "path": ""
+      },
+      {
+        "name": "`",
+        "objectId": 0,
+        "parentId": 62,
+        "flags": 14,
+        "byteSize": 364,
+        "path": ""
+      },
+      {
+        "name": "`",
+        "objectId": 0,
+        "parentId": 63,
+        "flags": 3,
+        "byteSize": 364,
+        "path": ""
+      },
+      {
+        "name": "`",
+        "objectId": 0,
+        "parentId": 64,
+        "flags": 41,
+        "byteSize": 364,
+        "path": ""
+      },
+      {
+        "name": "`",
+        "objectId": 0,
+        "parentId": 65,
+        "flags": 44,
+        "byteSize": 364,
+        "path": ""
+      },
+      {
+        "name": "`",
+        "objectId": 0,
+        "parentId": 66,
+        "flags": 4294967295,
+        "byteSize": 364,
+        "path": ""
+      },
+      {
+        "name": "",
+        "objectId": 0,
+        "parentId": 67,
+        "flags": 4294967295,
+        "byteSize": 420,
+        "path": ""
+      }
+    ],
+    "particleEmitters": [],
+    "particleEmitters2": [
+      {
+        "name": "`",
+        "objectId": 0,
+        "parentId": 68,
+        "flags": 4294967295,
+        "byteSize": 415
+      },
+      {
+        "name": "`",
+        "objectId": 0,
+        "parentId": 69,
+        "flags": 4294967295,
+        "byteSize": 407
+      }
+    ],
+    "ribbonEmitters": [
+      {
+        "name": "`",
+        "objectId": 0,
+        "parentId": 70,
+        "flags": 7,
+        "byteSize": 312
+      }
+    ],
+    "eventObjects": [
+      {
+        "name": "SNDXAOCR",
+        "objectId": 71,
+        "parentId": -1,
+        "flags": 1024,
+        "byteSize": 96
+      }
+    ],
+    "lights": []
+  },
+  {
+    "hero": "HeroBloodElf",
+    "model": "Units\\Human\\HeroBloodElf\\HeroBloodElf.mdx",
+    "chunks": {
+      "VERS": 4,
+      "MODL": 372,
+      "SEQS": 1452,
+      "GLBS": 32,
+      "MTLS": 316,
+      "TEXS": 1608,
+      "GEOS": 34155,
+      "GEOA": 1212,
+      "BONE": 334996,
+      "HELP": 9436,
+      "ATCH": 5232,
+      "PIVT": 1176,
+      "PRE2": 846,
+      "EVTS": 1008,
+      "CLID": 232
+    },
+    "attachments": [
+      {
+        "name": "`",
+        "objectId": 0,
+        "parentId": 73,
+        "flags": 24,
+        "byteSize": 364,
+        "path": ""
+      },
+      {
+        "name": "`",
+        "objectId": 0,
+        "parentId": 74,
+        "flags": 24,
+        "byteSize": 364,
+        "path": ""
+      },
+      {
+        "name": "`",
+        "objectId": 0,
+        "parentId": 75,
+        "flags": 32,
+        "byteSize": 364,
+        "path": ""
+      },
+      {
+        "name": "`",
+        "objectId": 0,
+        "parentId": 76,
+        "flags": 37,
+        "byteSize": 364,
+        "path": ""
+      },
+      {
+        "name": "`",
+        "objectId": 0,
+        "parentId": 77,
+        "flags": 6,
+        "byteSize": 364,
+        "path": ""
+      },
+      {
+        "name": "`",
+        "objectId": 0,
+        "parentId": 78,
+        "flags": 60,
+        "byteSize": 364,
+        "path": ""
+      },
+      {
+        "name": "`",
+        "objectId": 0,
+        "parentId": 79,
+        "flags": 64,
+        "byteSize": 364,
+        "path": ""
+      },
+      {
+        "name": "`",
+        "objectId": 0,
+        "parentId": 80,
+        "flags": 4294967295,
+        "byteSize": 364,
+        "path": ""
+      },
+      {
+        "name": "`",
+        "objectId": 0,
+        "parentId": 81,
+        "flags": 4294967295,
+        "byteSize": 364,
+        "path": ""
+      },
+      {
+        "name": "\u0010\u0001",
+        "objectId": 0,
+        "parentId": 82,
+        "flags": 70,
+        "byteSize": 580,
+        "path": ""
+      },
+      {
+        "name": " \u0001",
+        "objectId": 0,
+        "parentId": 83,
+        "flags": 71,
+        "byteSize": 596,
+        "path": ""
+      },
+      {
+        "name": "À\u0001",
+        "objectId": 0,
+        "parentId": 84,
+        "flags": 72,
+        "byteSize": 780,
+        "path": ""
+      }
+    ],
+    "particleEmitters": [],
+    "particleEmitters2": [
+      {
+        "name": "`",
+        "objectId": 0,
+        "parentId": 85,
+        "flags": 32,
+        "byteSize": 455
+      },
+      {
+        "name": "`",
+        "objectId": 0,
+        "parentId": 86,
+        "flags": 37,
+        "byteSize": 391
+      }
+    ],
+    "ribbonEmitters": [],
+    "eventObjects": [
+      {
+        "name": "FPTxFBL0",
+        "objectId": 87,
+        "parentId": -1,
+        "flags": 1024,
+        "byteSize": 96
+      }
+    ],
+    "lights": []
+  },
+  {
+    "hero": "HeroCryptLord",
+    "model": "Units\\Undead\\HeroCryptLord\\HeroCryptLord.mdx",
+    "chunks": {
+      "VERS": 4,
+      "MODL": 372,
+      "SEQS": 2244,
+      "MTLS": 340,
+      "TEXS": 1608,
+      "GEOS": 44611,
+      "GEOA": 1004,
+      "BONE": 50192,
+      "HELP": 198820,
+      "ATCH": 6188,
+      "PIVT": 1920,
+      "PRE2": 3379,
+      "RIBB": 688,
+      "EVTS": 2148,
+      "CLID": 232
+    },
+    "attachments": [
+      {
+        "name": "`",
+        "objectId": 0,
+        "parentId": 117,
+        "flags": 71,
+        "byteSize": 420,
+        "path": ""
+      },
+      {
+        "name": "`",
+        "objectId": 0,
+        "parentId": 118,
+        "flags": 75,
+        "byteSize": 420,
+        "path": ""
+      },
+      {
+        "name": "`",
+        "objectId": 0,
+        "parentId": 119,
+        "flags": 78,
+        "byteSize": 420,
+        "path": ""
+      },
+      {
+        "name": "`",
+        "objectId": 0,
+        "parentId": 120,
+        "flags": 79,
+        "byteSize": 420,
+        "path": ""
+      },
+      {
+        "name": "`",
+        "objectId": 0,
+        "parentId": 121,
+        "flags": 82,
+        "byteSize": 420,
+        "path": ""
+      },
+      {
+        "name": "`",
+        "objectId": 0,
+        "parentId": 122,
+        "flags": 86,
+        "byteSize": 420,
+        "path": ""
+      },
+      {
+        "name": "`",
+        "objectId": 0,
+        "parentId": 123,
+        "flags": 90,
+        "byteSize": 420,
+        "path": ""
+      },
+      {
+        "name": "`",
+        "objectId": 0,
+        "parentId": 124,
+        "flags": 99,
+        "byteSize": 420,
+        "path": ""
+      },
+      {
+        "name": "`",
+        "objectId": 0,
+        "parentId": 125,
+        "flags": 100,
+        "byteSize": 420,
+        "path": ""
+      },
+      {
+        "name": "`",
+        "objectId": 0,
+        "parentId": 126,
+        "flags": 105,
+        "byteSize": 420,
+        "path": ""
+      },
+      {
+        "name": "`",
+        "objectId": 0,
+        "parentId": 127,
+        "flags": 109,
+        "byteSize": 420,
+        "path": ""
+      },
+      {
+        "name": "`",
+        "objectId": 0,
+        "parentId": 128,
+        "flags": 109,
+        "byteSize": 420,
+        "path": ""
+      },
+      {
+        "name": "`",
+        "objectId": 0,
+        "parentId": 129,
+        "flags": 88,
+        "byteSize": 420,
+        "path": ""
+      },
+      {
+        "name": "`",
+        "objectId": 0,
+        "parentId": 130,
+        "flags": 4294967295,
+        "byteSize": 364,
+        "path": ""
+      },
+      {
+        "name": "`",
+        "objectId": 0,
+        "parentId": 131,
+        "flags": 4294967295,
+        "byteSize": 364,
+        "path": ""
+      }
+    ],
+    "particleEmitters": [],
+    "particleEmitters2": [
+      {
+        "name": "À",
+        "objectId": 0,
+        "parentId": 132,
+        "flags": 4294967295,
+        "byteSize": 623
+      },
+      {
+        "name": "À",
+        "objectId": 0,
+        "parentId": 133,
+        "flags": 4294967295,
+        "byteSize": 639
+      },
+      {
+        "name": "À",
+        "objectId": 0,
+        "parentId": 134,
+        "flags": 4294967295,
+        "byteSize": 823
+      },
+      {
+        "name": "À",
+        "objectId": 0,
+        "parentId": 135,
+        "flags": 4294967295,
+        "byteSize": 639
+      },
+      {
+        "name": "À",
+        "objectId": 0,
+        "parentId": 136,
+        "flags": 4294967295,
+        "byteSize": 655
+      }
+    ],
+    "ribbonEmitters": [
+      {
+        "name": "`",
+        "objectId": 0,
+        "parentId": 137,
+        "flags": 105,
+        "byteSize": 336
+      },
+      {
+        "name": "`",
+        "objectId": 0,
+        "parentId": 138,
+        "flags": 109,
+        "byteSize": 352
+      }
+    ],
+    "eventObjects": [
+      {
+        "name": "SPLTDBL0",
+        "objectId": 139,
+        "parentId": -1,
+        "flags": 1024,
+        "byteSize": 96
+      }
+    ],
+    "lights": []
+  },
+  {
+    "hero": "HeroDeathKnight",
+    "model": "Units\\Undead\\HeroDeathKnight\\HeroDeathKnight.mdx",
+    "chunks": {
+      "VERS": 4,
+      "MODL": 372,
+      "SEQS": 1056,
+      "GLBS": 16,
+      "MTLS": 244,
+      "TEXS": 1340,
+      "GEOS": 31433,
+      "GEOA": 500,
+      "BONE": 105376,
+      "HELP": 10672,
+      "ATCH": 5824,
+      "PIVT": 1200,
+      "PRE2": 427,
+      "EVTS": 896,
+      "CLID": 336
+    },
+    "attachments": [
+      {
+        "name": "`",
+        "objectId": 0,
+        "parentId": 75,
+        "flags": 5,
+        "byteSize": 364,
+        "path": ""
+      },
+      {
+        "name": "`",
+        "objectId": 0,
+        "parentId": 76,
+        "flags": 7,
+        "byteSize": 364,
+        "path": ""
+      },
+      {
+        "name": "`",
+        "objectId": 0,
+        "parentId": 77,
+        "flags": 3,
+        "byteSize": 364,
+        "path": ""
+      },
+      {
+        "name": "`",
+        "objectId": 0,
+        "parentId": 78,
+        "flags": 15,
+        "byteSize": 364,
+        "path": ""
+      },
+      {
+        "name": "`",
+        "objectId": 0,
+        "parentId": 79,
+        "flags": 19,
+        "byteSize": 364,
+        "path": ""
+      },
+      {
+        "name": "`",
+        "objectId": 0,
+        "parentId": 80,
+        "flags": 21,
+        "byteSize": 364,
+        "path": ""
+      },
+      {
+        "name": "`",
+        "objectId": 0,
+        "parentId": 81,
+        "flags": 11,
+        "byteSize": 364,
+        "path": ""
+      },
+      {
+        "name": "`",
+        "objectId": 0,
+        "parentId": 82,
+        "flags": 39,
+        "byteSize": 364,
+        "path": ""
+      },
+      {
+        "name": "`",
+        "objectId": 0,
+        "parentId": 83,
+        "flags": 40,
+        "byteSize": 364,
+        "path": ""
+      },
+      {
+        "name": "`",
+        "objectId": 0,
+        "parentId": 84,
+        "flags": 52,
+        "byteSize": 364,
+        "path": ""
+      },
+      {
+        "name": "`",
+        "objectId": 0,
+        "parentId": 85,
+        "flags": 52,
+        "byteSize": 364,
+        "path": ""
+      },
+      {
+        "name": "`",
+        "objectId": 0,
+        "parentId": 86,
+        "flags": 35,
+        "byteSize": 364,
+        "path": ""
+      },
+      {
+        "name": "`",
+        "objectId": 0,
+        "parentId": 87,
+        "flags": 2,
+        "byteSize": 364,
+        "path": ""
+      },
+      {
+        "name": "`",
+        "objectId": 0,
+        "parentId": 88,
+        "flags": 2,
+        "byteSize": 364,
+        "path": ""
+      },
+      {
+        "name": "`",
+        "objectId": 0,
+        "parentId": 89,
+        "flags": 4294967295,
+        "byteSize": 364,
+        "path": ""
+      },
+      {
+        "name": "`",
+        "objectId": 0,
+        "parentId": 90,
+        "flags": 4294967295,
+        "byteSize": 364,
+        "path": ""
+      }
+    ],
+    "particleEmitters": [],
+    "particleEmitters2": [
+      {
+        "name": "¤",
+        "objectId": 0,
+        "parentId": 91,
+        "flags": 4294967295,
+        "byteSize": 427
+      }
+    ],
+    "ribbonEmitters": [],
+    "eventObjects": [
+      {
+        "name": "FPTxFHL0",
+        "objectId": 92,
+        "parentId": -1,
+        "flags": 1024,
+        "byteSize": 152
+      }
+    ],
+    "lights": []
+  },
+  {
+    "hero": "HeroDemonHunter",
+    "model": "Units\\NightElf\\HeroDemonHunter\\HeroDemonHunter.mdx",
+    "chunks": {
+      "VERS": 4,
+      "MODL": 372,
+      "SEQS": 2904,
+      "GLBS": 36,
+      "MTLS": 876,
+      "TEXS": 2412,
+      "GEOS": 67015,
+      "GEOA": 2828,
+      "BONE": 154368,
+      "LITE": 368,
+      "HELP": 140876,
+      "ATCH": 9144,
+      "PIVT": 2832,
+      "PRE2": 1750,
+      "EVTS": 1916,
+      "CLID": 232
+    },
+    "attachments": [
+      {
+        "name": "`",
+        "objectId": 0,
+        "parentId": 197,
+        "flags": 160,
+        "byteSize": 468,
+        "path": ""
+      },
+      {
+        "name": "`",
+        "objectId": 0,
+        "parentId": 198,
+        "flags": 163,
+        "byteSize": 468,
+        "path": ""
+      },
+      {
+        "name": "`",
+        "objectId": 0,
+        "parentId": 199,
+        "flags": 167,
+        "byteSize": 468,
+        "path": ""
+      },
+      {
+        "name": "`",
+        "objectId": 0,
+        "parentId": 200,
+        "flags": 167,
+        "byteSize": 468,
+        "path": ""
+      },
+      {
+        "name": "`",
+        "objectId": 0,
+        "parentId": 201,
+        "flags": 170,
+        "byteSize": 468,
+        "path": ""
+      },
+      {
+        "name": "`",
+        "objectId": 0,
+        "parentId": 202,
+        "flags": 47,
+        "byteSize": 468,
+        "path": ""
+      },
+      {
+        "name": "`",
+        "objectId": 0,
+        "parentId": 203,
+        "flags": 164,
+        "byteSize": 468,
+        "path": ""
+      },
+      {
+        "name": "`",
+        "objectId": 0,
+        "parentId": 204,
+        "flags": 4294967295,
+        "byteSize": 364,
+        "path": ""
+      },
+      {
+        "name": "`",
+        "objectId": 0,
+        "parentId": 205,
+        "flags": 4294967295,
+        "byteSize": 364,
+        "path": ""
+      },
+      {
+        "name": "Ü",
+        "objectId": 0,
+        "parentId": 206,
+        "flags": 182,
+        "byteSize": 640,
+        "path": ""
+      },
+      {
+        "name": "Ü",
+        "objectId": 0,
+        "parentId": 207,
+        "flags": 182,
+        "byteSize": 640,
+        "path": ""
+      },
+      {
+        "name": "Ü",
+        "objectId": 0,
+        "parentId": 208,
+        "flags": 185,
+        "byteSize": 640,
+        "path": ""
+      },
+      {
+        "name": "`",
+        "objectId": 0,
+        "parentId": 209,
+        "flags": 87,
+        "byteSize": 516,
+        "path": ""
+      },
+      {
+        "name": "\u0014\u0001",
+        "objectId": 0,
+        "parentId": 210,
+        "flags": 179,
+        "byteSize": 696,
+        "path": ""
+      },
+      {
+        "name": "Ü",
+        "objectId": 0,
+        "parentId": 211,
+        "flags": 190,
+        "byteSize": 640,
+        "path": ""
+      },
+      {
+        "name": "Ü",
+        "objectId": 0,
+        "parentId": 212,
+        "flags": 193,
+        "byteSize": 640,
+        "path": ""
+      },
+      {
+        "name": "`",
+        "objectId": 0,
+        "parentId": 213,
+        "flags": 4294967295,
+        "byteSize": 364,
+        "path": ""
+      },
+      {
+        "name": "`",
+        "objectId": 0,
+        "parentId": 214,
+        "flags": 4294967295,
+        "byteSize": 364,
+        "path": ""
+      }
+    ],
+    "particleEmitters": [],
+    "particleEmitters2": [
+      {
+        "name": "x\u0001",
+        "objectId": 0,
+        "parentId": 215,
+        "flags": 4294967295,
+        "byteSize": 775
+      },
+      {
+        "name": "\u0010\u0002",
+        "objectId": 0,
+        "parentId": 216,
+        "flags": 4294967295,
+        "byteSize": 975
+      }
+    ],
+    "ribbonEmitters": [],
+    "eventObjects": [
+      {
+        "name": "SNDXKDH1",
+        "objectId": 217,
+        "parentId": -1,
+        "flags": 1024,
+        "byteSize": 96
+      }
+    ],
+    "lights": [
+      {
+        "name": "`",
+        "objectId": 0,
+        "parentId": 155,
+        "flags": 4294967295,
+        "byteSize": 368
+      }
+    ]
+  },
+  {
+    "hero": "HeroDreadLord",
+    "model": "Units\\Undead\\HeroDreadLord\\HeroDreadLord.mdx",
+    "chunks": {
+      "VERS": 4,
+      "MODL": 372,
+      "SEQS": 1452,
+      "GLBS": 12,
+      "MTLS": 300,
+      "TEXS": 1340,
+      "GEOS": 44227,
+      "GEOA": 1536,
+      "BONE": 114808,
+      "HELP": 87436,
+      "ATCH": 3960,
+      "PIVT": 2280,
+      "PRE2": 2255,
+      "EVTS": 672,
+      "CLID": 232
+    },
+    "attachments": [
+      {
+        "name": "`",
+        "objectId": 0,
+        "parentId": 167,
+        "flags": 149,
+        "byteSize": 404,
+        "path": ""
+      },
+      {
+        "name": "`",
+        "objectId": 0,
+        "parentId": 168,
+        "flags": 152,
+        "byteSize": 404,
+        "path": ""
+      },
+      {
+        "name": "`",
+        "objectId": 0,
+        "parentId": 169,
+        "flags": 156,
+        "byteSize": 404,
+        "path": ""
+      },
+      {
+        "name": "`",
+        "objectId": 0,
+        "parentId": 170,
+        "flags": 156,
+        "byteSize": 404,
+        "path": ""
+      },
+      {
+        "name": "`",
+        "objectId": 0,
+        "parentId": 171,
+        "flags": 162,
+        "byteSize": 404,
+        "path": ""
+      },
+      {
+        "name": "`",
+        "objectId": 0,
+        "parentId": 172,
+        "flags": 162,
+        "byteSize": 404,
+        "path": ""
+      },
+      {
+        "name": "`",
+        "objectId": 0,
+        "parentId": 173,
+        "flags": 166,
+        "byteSize": 404,
+        "path": ""
+      },
+      {
+        "name": "`",
+        "objectId": 0,
+        "parentId": 174,
+        "flags": 153,
+        "byteSize": 404,
+        "path": ""
+      },
+      {
+        "name": "`",
+        "objectId": 0,
+        "parentId": 175,
+        "flags": 4294967295,
+        "byteSize": 364,
+        "path": ""
+      },
+      {
+        "name": "`",
+        "objectId": 0,
+        "parentId": 176,
+        "flags": 175,
+        "byteSize": 364,
+        "path": ""
+      }
+    ],
+    "particleEmitters": [],
+    "particleEmitters2": [
+      {
+        "name": "¤",
+        "objectId": 0,
+        "parentId": 177,
+        "flags": 156,
+        "byteSize": 459
+      },
+      {
+        "name": "¤",
+        "objectId": 0,
+        "parentId": 178,
+        "flags": 162,
+        "byteSize": 459
+      },
+      {
+        "name": "¤",
+        "objectId": 0,
+        "parentId": 179,
+        "flags": 162,
+        "byteSize": 459
+      },
+      {
+        "name": "À",
+        "objectId": 0,
+        "parentId": 180,
+        "flags": 145,
+        "byteSize": 487
+      },
+      {
+        "name": "`",
+        "objectId": 0,
+        "parentId": 181,
+        "flags": 4294967295,
+        "byteSize": 391
+      }
+    ],
+    "ribbonEmitters": [],
+    "eventObjects": [
+      {
+        "name": "SNDXDDRL",
+        "objectId": 182,
+        "parentId": -1,
+        "flags": 1024,
+        "byteSize": 96
+      }
+    ],
+    "lights": []
+  },
+  {
+    "hero": "HeroFarSeer",
+    "model": "Units\\Orc\\HeroFarSeer\\HeroFarSeer.mdx",
+    "chunks": {
+      "VERS": 4,
+      "MODL": 372,
+      "SEQS": 1320,
+      "GLBS": 4,
+      "MTLS": 204,
+      "TEXS": 1340,
+      "GEOS": 29856,
+      "BONE": 87556,
+      "HELP": 2900,
+      "ATCH": 5824,
+      "PIVT": 936,
+      "PRE2": 1700,
+      "EVTS": 1344,
+      "CLID": 348
+    },
+    "attachments": [
+      {
+        "name": "`",
+        "objectId": 0,
+        "parentId": 43,
+        "flags": 3,
+        "byteSize": 364,
+        "path": ""
+      },
+      {
+        "name": "`",
+        "objectId": 0,
+        "parentId": 44,
+        "flags": 3,
+        "byteSize": 364,
+        "path": ""
+      },
+      {
+        "name": "`",
+        "objectId": 0,
+        "parentId": 45,
+        "flags": 3,
+        "byteSize": 364,
+        "path": ""
+      },
+      {
+        "name": "`",
+        "objectId": 0,
+        "parentId": 46,
+        "flags": 3,
+        "byteSize": 364,
+        "path": ""
+      },
+      {
+        "name": "`",
+        "objectId": 0,
+        "parentId": 47,
+        "flags": 10,
+        "byteSize": 364,
+        "path": ""
+      },
+      {
+        "name": "`",
+        "objectId": 0,
+        "parentId": 48,
+        "flags": 13,
+        "byteSize": 364,
+        "path": ""
+      },
+      {
+        "name": "`",
+        "objectId": 0,
+        "parentId": 49,
+        "flags": 12,
+        "byteSize": 364,
+        "path": ""
+      },
+      {
+        "name": "`",
+        "objectId": 0,
+        "parentId": 50,
+        "flags": 20,
+        "byteSize": 364,
+        "path": ""
+      },
+      {
+        "name": "`",
+        "objectId": 0,
+        "parentId": 51,
+        "flags": 7,
+        "byteSize": 364,
+        "path": ""
+      },
+      {
+        "name": "`",
+        "objectId": 0,
+        "parentId": 52,
+        "flags": 25,
+        "byteSize": 364,
+        "path": ""
+      },
+      {
+        "name": "`",
+        "objectId": 0,
+        "parentId": 53,
+        "flags": 28,
+        "byteSize": 364,
+        "path": ""
+      },
+      {
+        "name": "`",
+        "objectId": 0,
+        "parentId": 54,
+        "flags": 36,
+        "byteSize": 364,
+        "path": ""
+      },
+      {
+        "name": "`",
+        "objectId": 0,
+        "parentId": 55,
+        "flags": 41,
+        "byteSize": 364,
+        "path": ""
+      },
+      {
+        "name": "`",
+        "objectId": 0,
+        "parentId": 56,
+        "flags": 41,
+        "byteSize": 364,
+        "path": ""
+      },
+      {
+        "name": "`",
+        "objectId": 0,
+        "parentId": 57,
+        "flags": 4294967295,
+        "byteSize": 364,
+        "path": ""
+      },
+      {
+        "name": "`",
+        "objectId": 0,
+        "parentId": 58,
+        "flags": 4294967295,
+        "byteSize": 364,
+        "path": ""
+      }
+    ],
+    "particleEmitters": [],
+    "particleEmitters2": [
+      {
+        "name": " ",
+        "objectId": 0,
+        "parentId": 59,
+        "flags": 13,
+        "byteSize": 439
+      },
+      {
+        "name": "",
+        "objectId": 0,
+        "parentId": 60,
+        "flags": 4294967295,
+        "byteSize": 427
+      },
+      {
+        "name": "¤",
+        "objectId": 0,
+        "parentId": 61,
+        "flags": 4294967295,
+        "byteSize": 451
+      },
+      {
+        "name": "`",
+        "objectId": 0,
+        "parentId": 62,
+        "flags": 4294967295,
+        "byteSize": 383
+      }
+    ],
+    "ribbonEmitters": [],
+    "eventObjects": [
+      {
+        "name": "SNDXDFAR",
+        "objectId": 63,
+        "parentId": -1,
+        "flags": 1024,
+        "byteSize": 96
+      }
+    ],
+    "lights": []
+  },
+  {
+    "hero": "HeroGoblinAlchemist",
+    "model": "Units\\Creeps\\HeroGoblinAlchemist\\HeroGoblinAlchemist.mdx",
+    "chunks": {
+      "VERS": 4,
+      "MODL": 372,
+      "SEQS": 3168,
+      "GLBS": 60,
+      "MTLS": 1384,
+      "TEXS": 3484,
+      "GEOS": 66547,
+      "GEOA": 2576,
+      "BONE": 487912,
+      "HELP": 18832,
+      "ATCH": 3640,
+      "PIVT": 1524,
+      "PRE2": 6842,
+      "RIBB": 1016,
+      "EVTS": 808,
+      "CLID": 348
+    },
+    "attachments": [
+      {
+        "name": "`",
+        "objectId": 0,
+        "parentId": 91,
+        "flags": 11,
+        "byteSize": 364,
+        "path": ""
+      },
+      {
+        "name": "`",
+        "objectId": 0,
+        "parentId": 92,
+        "flags": 14,
+        "byteSize": 364,
+        "path": ""
+      },
+      {
+        "name": "`",
+        "objectId": 0,
+        "parentId": 93,
+        "flags": 24,
+        "byteSize": 364,
+        "path": ""
+      },
+      {
+        "name": "`",
+        "objectId": 0,
+        "parentId": 94,
+        "flags": 24,
+        "byteSize": 364,
+        "path": ""
+      },
+      {
+        "name": "`",
+        "objectId": 0,
+        "parentId": 95,
+        "flags": 38,
+        "byteSize": 364,
+        "path": ""
+      },
+      {
+        "name": "`",
+        "objectId": 0,
+        "parentId": 96,
+        "flags": 38,
+        "byteSize": 364,
+        "path": ""
+      },
+      {
+        "name": "`",
+        "objectId": 0,
+        "parentId": 97,
+        "flags": 47,
+        "byteSize": 364,
+        "path": ""
+      },
+      {
+        "name": "`",
+        "objectId": 0,
+        "parentId": 98,
+        "flags": 21,
+        "byteSize": 364,
+        "path": ""
+      },
+      {
+        "name": "`",
+        "objectId": 0,
+        "parentId": 99,
+        "flags": 4294967295,
+        "byteSize": 364,
+        "path": ""
+      },
+      {
+        "name": "`",
+        "objectId": 0,
+        "parentId": 100,
+        "flags": 4294967295,
+        "byteSize": 364,
+        "path": ""
+      }
+    ],
+    "particleEmitters": [],
+    "particleEmitters2": [
+      {
+        "name": "Ø",
+        "objectId": 0,
+        "parentId": 101,
+        "flags": 21,
+        "byteSize": 551
+      },
+      {
+        "name": "Ø",
+        "objectId": 0,
+        "parentId": 102,
+        "flags": 90,
+        "byteSize": 727
+      },
+      {
+        "name": "\b\u0002",
+        "objectId": 0,
+        "parentId": 103,
+        "flags": 90,
+        "byteSize": 1031
+      },
+      {
+        "name": "`",
+        "objectId": 0,
+        "parentId": 104,
+        "flags": 4294967295,
+        "byteSize": 343
+      },
+      {
+        "name": "`",
+        "objectId": 0,
+        "parentId": 105,
+        "flags": 4294967295,
+        "byteSize": 343
+      },
+      {
+        "name": "`",
+        "objectId": 0,
+        "parentId": 106,
+        "flags": 4294967295,
+        "byteSize": 495
+      },
+      {
+        "name": "`",
+        "objectId": 0,
+        "parentId": 107,
+        "flags": 4294967295,
+        "byteSize": 495
+      },
+      {
+        "name": "`",
+        "objectId": 0,
+        "parentId": 108,
+        "flags": 4294967295,
+        "byteSize": 495
+      },
+      {
+        "name": "`",
+        "objectId": 0,
+        "parentId": 109,
+        "flags": 4294967295,
+        "byteSize": 343
+      },
+      {
+        "name": "`",
+        "objectId": 0,
+        "parentId": 110,
+        "flags": 4294967295,
+        "byteSize": 495
+      },
+      {
+        "name": "`",
+        "objectId": 0,
+        "parentId": 111,
+        "flags": 4294967295,
+        "byteSize": 343
+      },
+      {
+        "name": "`",
+        "objectId": 0,
+        "parentId": 112,
+        "flags": 4294967295,
+        "byteSize": 343
+      },
+      {
+        "name": "`",
+        "objectId": 0,
+        "parentId": 113,
+        "flags": 4294967295,
+        "byteSize": 495
+      },
+      {
+        "name": "`",
+        "objectId": 0,
+        "parentId": 114,
+        "flags": 4294967295,
+        "byteSize": 343
+      }
+    ],
+    "ribbonEmitters": [
+      {
+        "name": "¬",
+        "objectId": 0,
+        "parentId": 115,
+        "flags": 25,
+        "byteSize": 380
+      },
+      {
+        "name": "¬\u0001",
+        "objectId": 0,
+        "parentId": 116,
+        "flags": 39,
+        "byteSize": 636
+      }
+    ],
+    "eventObjects": [
+      {
+        "name": "FPTxFAR2",
+        "objectId": 117,
+        "parentId": -1,
+        "flags": 1024,
+        "byteSize": 96
+      }
+    ],
+    "lights": []
+  },
+  {
+    "hero": "HeroKeeperoftheGrove",
+    "model": "Units\\NightElf\\HeroKeeperoftheGrove\\HeroKeeperoftheGrove.mdx",
+    "chunks": {
+      "VERS": 4,
+      "MODL": 372,
+      "SEQS": 1584,
+      "GLBS": 12,
+      "MTLS": 340,
+      "TEXS": 1608,
+      "GEOS": 43790,
+      "GEOA": 1660,
+      "BONE": 320460,
+      "HELP": 13904,
+      "ATCH": 5460,
+      "PIVT": 1596,
+      "PRE2": 2008,
+      "EVTS": 1120,
+      "CLID": 348
+    },
+    "attachments": [
+      {
+        "name": "`",
+        "objectId": 0,
+        "parentId": 101,
+        "flags": 20,
+        "byteSize": 364,
+        "path": ""
+      },
+      {
+        "name": "`",
+        "objectId": 0,
+        "parentId": 102,
+        "flags": 24,
+        "byteSize": 364,
+        "path": ""
+      },
+      {
+        "name": "`",
+        "objectId": 0,
+        "parentId": 103,
+        "flags": 15,
+        "byteSize": 364,
+        "path": ""
+      },
+      {
+        "name": "`",
+        "objectId": 0,
+        "parentId": 104,
+        "flags": 32,
+        "byteSize": 364,
+        "path": ""
+      },
+      {
+        "name": "`",
+        "objectId": 0,
+        "parentId": 105,
+        "flags": 36,
+        "byteSize": 364,
+        "path": ""
+      },
+      {
+        "name": "`",
+        "objectId": 0,
+        "parentId": 106,
+        "flags": 42,
+        "byteSize": 364,
+        "path": ""
+      },
+      {
+        "name": "`",
+        "objectId": 0,
+        "parentId": 107,
+        "flags": 47,
+        "byteSize": 364,
+        "path": ""
+      },
+      {
+        "name": "`",
+        "objectId": 0,
+        "parentId": 108,
+        "flags": 47,
+        "byteSize": 364,
+        "path": ""
+      },
+      {
+        "name": "`",
+        "objectId": 0,
+        "parentId": 109,
+        "flags": 73,
+        "byteSize": 364,
+        "path": ""
+      },
+      {
+        "name": "`",
+        "objectId": 0,
+        "parentId": 110,
+        "flags": 38,
+        "byteSize": 364,
+        "path": ""
+      },
+      {
+        "name": "`",
+        "objectId": 0,
+        "parentId": 111,
+        "flags": 96,
+        "byteSize": 364,
+        "path": ""
+      },
+      {
+        "name": "`",
+        "objectId": 0,
+        "parentId": 112,
+        "flags": 12,
+        "byteSize": 364,
+        "path": ""
+      },
+      {
+        "name": "`",
+        "objectId": 0,
+        "parentId": 113,
+        "flags": 12,
+        "byteSize": 364,
+        "path": ""
+      },
+      {
+        "name": "`",
+        "objectId": 0,
+        "parentId": 114,
+        "flags": 4294967295,
+        "byteSize": 364,
+        "path": ""
+      },
+      {
+        "name": "`",
+        "objectId": 0,
+        "parentId": 115,
+        "flags": 4294967295,
+        "byteSize": 364,
+        "path": ""
+      }
+    ],
+    "particleEmitters": [],
+    "particleEmitters2": [
+      {
+        "name": "`",
+        "objectId": 0,
+        "parentId": 116,
+        "flags": 42,
+        "byteSize": 391
+      },
+      {
+        "name": "¤",
+        "objectId": 0,
+        "parentId": 117,
+        "flags": 47,
+        "byteSize": 467
+      },
+      {
+        "name": "¤",
+        "objectId": 0,
+        "parentId": 118,
+        "flags": 47,
+        "byteSize": 467
+      },
+      {
+        "name": "|\u0001",
+        "objectId": 0,
+        "parentId": 119,
+        "flags": 4294967295,
+        "byteSize": 683
+      }
+    ],
+    "ribbonEmitters": [],
+    "eventObjects": [
+      {
+        "name": "FPTxFCR0",
+        "objectId": 120,
+        "parentId": -1,
+        "flags": 1024,
+        "byteSize": 96
+      }
+    ],
+    "lights": []
+  },
+  {
+    "hero": "HeroLich",
+    "model": "Units\\Undead\\HeroLich\\HeroLich.mdx",
+    "chunks": {
+      "VERS": 4,
+      "MODL": 372,
+      "SEQS": 1320,
+      "GLBS": 12,
+      "MTLS": 556,
+      "TEXS": 2412,
+      "GEOS": 38050,
+      "GEOA": 1364,
+      "BONE": 153100,
+      "HELP": 10892,
+      "ATCH": 2748,
+      "PIVT": 1512,
+      "PRE2": 1457,
+      "EVTS": 224,
+      "CLID": 240
+    },
+    "attachments": [
+      {
+        "name": "`",
+        "objectId": 0,
+        "parentId": 112,
+        "flags": 9,
+        "byteSize": 404,
+        "path": ""
+      },
+      {
+        "name": "`",
+        "objectId": 0,
+        "parentId": 113,
+        "flags": 21,
+        "byteSize": 404,
+        "path": ""
+      },
+      {
+        "name": "`",
+        "objectId": 0,
+        "parentId": 114,
+        "flags": 21,
+        "byteSize": 404,
+        "path": ""
+      },
+      {
+        "name": "`",
+        "objectId": 0,
+        "parentId": 115,
+        "flags": 104,
+        "byteSize": 404,
+        "path": ""
+      },
+      {
+        "name": "`",
+        "objectId": 0,
+        "parentId": 116,
+        "flags": 6,
+        "byteSize": 404,
+        "path": ""
+      },
+      {
+        "name": "`",
+        "objectId": 0,
+        "parentId": 117,
+        "flags": 4294967295,
+        "byteSize": 364,
+        "path": ""
+      },
+      {
+        "name": "`",
+        "objectId": 0,
+        "parentId": 118,
+        "flags": 4294967295,
+        "byteSize": 364,
+        "path": ""
+      }
+    ],
+    "particleEmitters": [],
+    "particleEmitters2": [
+      {
+        "name": "¤",
+        "objectId": 0,
+        "parentId": 119,
+        "flags": 103,
+        "byteSize": 451
+      },
+      {
+        "name": "Ø",
+        "objectId": 0,
+        "parentId": 120,
+        "flags": 105,
+        "byteSize": 503
+      },
+      {
+        "name": "Ø",
+        "objectId": 0,
+        "parentId": 121,
+        "flags": 105,
+        "byteSize": 503
+      }
+    ],
+    "ribbonEmitters": [],
+    "eventObjects": [
+      {
+        "name": "SNDXDLIC",
+        "objectId": 122,
+        "parentId": -1,
+        "flags": 1024,
+        "byteSize": 96
+      }
+    ],
+    "lights": []
+  },
+  {
+    "hero": "HeroMoonPriestess",
+    "model": "Units\\NightElf\\HeroMoonPriestess\\HeroMoonPriestess.mdx",
+    "chunks": {
+      "VERS": 4,
+      "MODL": 372,
+      "SEQS": 1188,
+      "MTLS": 244,
+      "TEXS": 804,
+      "GEOS": 22465,
+      "BONE": 79324,
+      "HELP": 3344,
+      "ATCH": 5676,
+      "PIVT": 936,
+      "EVTS": 1008,
+      "CLID": 348
+    },
+    "attachments": [
+      {
+        "name": "`",
+        "objectId": 0,
+        "parentId": 51,
+        "flags": 4294967295,
+        "byteSize": 364,
+        "path": ""
+      },
+      {
+        "name": "`",
+        "objectId": 0,
+        "parentId": 52,
+        "flags": 4294967295,
+        "byteSize": 364,
+        "path": ""
+      },
+      {
+        "name": "`",
+        "objectId": 0,
+        "parentId": 53,
+        "flags": 6,
+        "byteSize": 364,
+        "path": ""
+      },
+      {
+        "name": "8\u0001",
+        "objectId": 0,
+        "parentId": 54,
+        "flags": 10,
+        "byteSize": 580,
+        "path": ""
+      },
+      {
+        "name": "`",
+        "objectId": 0,
+        "parentId": 55,
+        "flags": 12,
+        "byteSize": 364,
+        "path": ""
+      },
+      {
+        "name": "`",
+        "objectId": 0,
+        "parentId": 56,
+        "flags": 17,
+        "byteSize": 364,
+        "path": ""
+      },
+      {
+        "name": "`",
+        "objectId": 0,
+        "parentId": 57,
+        "flags": 17,
+        "byteSize": 364,
+        "path": ""
+      },
+      {
+        "name": "`",
+        "objectId": 0,
+        "parentId": 58,
+        "flags": 32,
+        "byteSize": 364,
+        "path": ""
+      },
+      {
+        "name": "`",
+        "objectId": 0,
+        "parentId": 59,
+        "flags": 34,
+        "byteSize": 364,
+        "path": ""
+      },
+      {
+        "name": "`",
+        "objectId": 0,
+        "parentId": 60,
+        "flags": 13,
+        "byteSize": 364,
+        "path": ""
+      },
+      {
+        "name": "`",
+        "objectId": 0,
+        "parentId": 61,
+        "flags": 13,
+        "byteSize": 364,
+        "path": ""
+      },
+      {
+        "name": "`",
+        "objectId": 0,
+        "parentId": 62,
+        "flags": 13,
+        "byteSize": 364,
+        "path": ""
+      },
+      {
+        "name": "`",
+        "objectId": 0,
+        "parentId": 63,
+        "flags": 13,
+        "byteSize": 364,
+        "path": ""
+      },
+      {
+        "name": "`",
+        "objectId": 0,
+        "parentId": 64,
+        "flags": 42,
+        "byteSize": 364,
+        "path": ""
+      },
+      {
+        "name": "`",
+        "objectId": 0,
+        "parentId": 65,
+        "flags": 46,
+        "byteSize": 364,
+        "path": ""
+      }
+    ],
+    "particleEmitters": [],
+    "particleEmitters2": [],
+    "ribbonEmitters": [],
+    "eventObjects": [
+      {
+        "name": "SNDXDMOO",
+        "objectId": 66,
+        "parentId": -1,
+        "flags": 1024,
+        "byteSize": 96
+      }
+    ],
+    "lights": []
+  },
+  {
+    "hero": "HeroMountainKing",
+    "model": "Units\\Human\\HeroMountainKing\\HeroMountainKing.mdx",
+    "chunks": {
+      "VERS": 4,
+      "MODL": 372,
+      "SEQS": 3564,
+      "GLBS": 12,
+      "MTLS": 708,
+      "TEXS": 1876,
+      "GEOS": 35504,
+      "GEOA": 1428,
+      "BONE": 222308,
+      "HELP": 11232,
+      "ATCH": 4060,
+      "PIVT": 1236,
+      "PRE2": 1365,
+      "EVTS": 1344,
+      "CLID": 116
+    },
+    "attachments": [
+      {
+        "name": "`",
+        "objectId": 0,
+        "parentId": 78,
+        "flags": 11,
+        "byteSize": 364,
+        "path": ""
+      },
+      {
+        "name": "`",
+        "objectId": 0,
+        "parentId": 79,
+        "flags": 14,
+        "byteSize": 364,
+        "path": ""
+      },
+      {
+        "name": "`",
+        "objectId": 0,
+        "parentId": 80,
+        "flags": 20,
+        "byteSize": 364,
+        "path": ""
+      },
+      {
+        "name": "`",
+        "objectId": 0,
+        "parentId": 81,
+        "flags": 37,
+        "byteSize": 364,
+        "path": ""
+      },
+      {
+        "name": "`",
+        "objectId": 0,
+        "parentId": 82,
+        "flags": 36,
+        "byteSize": 364,
+        "path": ""
+      },
+      {
+        "name": "`",
+        "objectId": 0,
+        "parentId": 83,
+        "flags": 48,
+        "byteSize": 364,
+        "path": ""
+      },
+      {
+        "name": "`",
+        "objectId": 0,
+        "parentId": 84,
+        "flags": 17,
+        "byteSize": 364,
+        "path": ""
+      },
+      {
+        "name": "Ü",
+        "objectId": 0,
+        "parentId": 85,
+        "flags": 0,
+        "byteSize": 784,
+        "path": ""
+      },
+      {
+        "name": "`",
+        "objectId": 0,
+        "parentId": 86,
+        "flags": 4294967295,
+        "byteSize": 364,
+        "path": ""
+      },
+      {
+        "name": "`",
+        "objectId": 0,
+        "parentId": 87,
+        "flags": 4294967295,
+        "byteSize": 364,
+        "path": ""
+      }
+    ],
+    "particleEmitters": [],
+    "particleEmitters2": [
+      {
+        "name": "Ø",
+        "objectId": 0,
+        "parentId": 88,
+        "flags": 37,
+        "byteSize": 655
+      },
+      {
+        "name": "`",
+        "objectId": 0,
+        "parentId": 89,
+        "flags": 4294967295,
+        "byteSize": 335
+      },
+      {
+        "name": "`",
+        "objectId": 0,
+        "parentId": 90,
+        "flags": 4294967295,
+        "byteSize": 375
+      }
+    ],
+    "ribbonEmitters": [],
+    "eventObjects": [
+      {
+        "name": "SNDXDMKG",
+        "objectId": 91,
+        "parentId": -1,
+        "flags": 1024,
+        "byteSize": 96
+      }
+    ],
+    "lights": []
+  },
+  {
+    "hero": "HeroPaladin",
+    "model": "Units\\Human\\HeroPaladin\\HeroPaladin.mdx",
+    "chunks": {
+      "VERS": 4,
+      "MODL": 372,
+      "SEQS": 1716,
+      "GLBS": 8,
+      "MTLS": 244,
+      "TEXS": 1340,
+      "GEOS": 24749,
+      "BONE": 224960,
+      "HELP": 21576,
+      "ATCH": 3276,
+      "PIVT": 708,
+      "PRE2": 415,
+      "RIBB": 456,
+      "EVTS": 1232,
+      "CLID": 232
+    },
+    "attachments": [
+      {
+        "name": "`",
+        "objectId": 0,
+        "parentId": 35,
+        "flags": 4294967295,
+        "byteSize": 364,
+        "path": ""
+      },
+      {
+        "name": "`",
+        "objectId": 0,
+        "parentId": 36,
+        "flags": 4294967295,
+        "byteSize": 364,
+        "path": ""
+      },
+      {
+        "name": "`",
+        "objectId": 0,
+        "parentId": 37,
+        "flags": 3,
+        "byteSize": 364,
+        "path": ""
+      },
+      {
+        "name": "`",
+        "objectId": 0,
+        "parentId": 38,
+        "flags": 4,
+        "byteSize": 364,
+        "path": ""
+      },
+      {
+        "name": "`",
+        "objectId": 0,
+        "parentId": 39,
+        "flags": 14,
+        "byteSize": 364,
+        "path": ""
+      },
+      {
+        "name": "`",
+        "objectId": 0,
+        "parentId": 40,
+        "flags": 18,
+        "byteSize": 364,
+        "path": ""
+      },
+      {
+        "name": "`",
+        "objectId": 0,
+        "parentId": 41,
+        "flags": 19,
+        "byteSize": 364,
+        "path": ""
+      },
+      {
+        "name": "`",
+        "objectId": 0,
+        "parentId": 42,
+        "flags": 29,
+        "byteSize": 364,
+        "path": ""
+      },
+      {
+        "name": "`",
+        "objectId": 0,
+        "parentId": 43,
+        "flags": 32,
+        "byteSize": 364,
+        "path": ""
+      }
+    ],
+    "particleEmitters": [],
+    "particleEmitters2": [
+      {
+        "name": "`",
+        "objectId": 0,
+        "parentId": 44,
+        "flags": 19,
+        "byteSize": 415
+      }
+    ],
+    "ribbonEmitters": [
+      {
+        "name": "ø",
+        "objectId": 0,
+        "parentId": 45,
+        "flags": 19,
+        "byteSize": 456
+      }
+    ],
+    "eventObjects": [
+      {
+        "name": "SNDXDPAL",
+        "objectId": 46,
+        "parentId": -1,
+        "flags": 1024,
+        "byteSize": 96
+      }
+    ],
+    "lights": []
+  },
+  {
+    "hero": "HeroShadowHunter",
+    "model": "Units\\Orc\\HeroShadowHunter\\HeroShadowHunter.mdx",
+    "chunks": {
+      "VERS": 4,
+      "MODL": 372,
+      "SEQS": 1848,
+      "GLBS": 8,
+      "MTLS": 276,
+      "TEXS": 804,
+      "GEOS": 29491,
+      "GEOA": 408,
+      "BONE": 212368,
+      "ATCH": 3340,
+      "PIVT": 744,
+      "EVTS": 1120,
+      "CLID": 248
+    },
+    "attachments": [
+      {
+        "name": "`",
+        "objectId": 0,
+        "parentId": 41,
+        "flags": 10,
+        "byteSize": 364,
+        "path": ""
+      },
+      {
+        "name": "`",
+        "objectId": 0,
+        "parentId": 42,
+        "flags": 13,
+        "byteSize": 364,
+        "path": ""
+      },
+      {
+        "name": "`",
+        "objectId": 0,
+        "parentId": 43,
+        "flags": 17,
+        "byteSize": 364,
+        "path": ""
+      },
+      {
+        "name": "`",
+        "objectId": 0,
+        "parentId": 44,
+        "flags": 19,
+        "byteSize": 364,
+        "path": ""
+      },
+      {
+        "name": "`",
+        "objectId": 0,
+        "parentId": 45,
+        "flags": 30,
+        "byteSize": 428,
+        "path": ""
+      },
+      {
+        "name": "`",
+        "objectId": 0,
+        "parentId": 46,
+        "flags": 29,
+        "byteSize": 364,
+        "path": ""
+      },
+      {
+        "name": "`",
+        "objectId": 0,
+        "parentId": 47,
+        "flags": 14,
+        "byteSize": 364,
+        "path": ""
+      },
+      {
+        "name": "`",
+        "objectId": 0,
+        "parentId": 48,
+        "flags": 4294967295,
+        "byteSize": 364,
+        "path": ""
+      },
+      {
+        "name": "`",
+        "objectId": 0,
+        "parentId": 49,
+        "flags": 4294967295,
+        "byteSize": 364,
+        "path": ""
+      }
+    ],
+    "particleEmitters": [],
+    "particleEmitters2": [],
+    "ribbonEmitters": [],
+    "eventObjects": [
+      {
+        "name": "SNDxDSHH",
+        "objectId": 50,
+        "parentId": -1,
+        "flags": 1024,
+        "byteSize": 96
+      }
+    ],
+    "lights": []
+  },
+  {
+    "hero": "HeroTaurenChieftain",
+    "model": "Units\\Orc\\HeroTaurenChieftain\\HeroTaurenChieftain.mdx",
+    "chunks": {
+      "VERS": 4,
+      "MODL": 372,
+      "SEQS": 1584,
+      "GLBS": 8,
+      "MTLS": 412,
+      "TEXS": 1072,
+      "GEOS": 25106,
+      "BONE": 283656,
+      "HELP": 45832,
+      "ATCH": 3276,
+      "PIVT": 1128,
+      "RIBB": 312,
+      "EVTS": 1472,
+      "CLID": 232
+    },
+    "attachments": [
+      {
+        "name": "`",
+        "objectId": 0,
+        "parentId": 69,
+        "flags": 4294967295,
+        "byteSize": 364,
+        "path": ""
+      },
+      {
+        "name": "`",
+        "objectId": 0,
+        "parentId": 70,
+        "flags": 69,
+        "byteSize": 364,
+        "path": ""
+      },
+      {
+        "name": "`",
+        "objectId": 0,
+        "parentId": 71,
+        "flags": 3,
+        "byteSize": 364,
+        "path": ""
+      },
+      {
+        "name": "`",
+        "objectId": 0,
+        "parentId": 72,
+        "flags": 9,
+        "byteSize": 364,
+        "path": ""
+      },
+      {
+        "name": "`",
+        "objectId": 0,
+        "parentId": 73,
+        "flags": 14,
+        "byteSize": 364,
+        "path": ""
+      },
+      {
+        "name": "`",
+        "objectId": 0,
+        "parentId": 74,
+        "flags": 18,
+        "byteSize": 364,
+        "path": ""
+      },
+      {
+        "name": "`",
+        "objectId": 0,
+        "parentId": 75,
+        "flags": 26,
+        "byteSize": 364,
+        "path": ""
+      },
+      {
+        "name": "`",
+        "objectId": 0,
+        "parentId": 76,
+        "flags": 59,
+        "byteSize": 364,
+        "path": ""
+      },
+      {
+        "name": "`",
+        "objectId": 0,
+        "parentId": 77,
+        "flags": 63,
+        "byteSize": 364,
+        "path": ""
+      }
+    ],
+    "particleEmitters": [],
+    "particleEmitters2": [],
+    "ribbonEmitters": [
+      {
+        "name": "`",
+        "objectId": 0,
+        "parentId": 78,
+        "flags": 3,
+        "byteSize": 312
+      }
+    ],
+    "eventObjects": [
+      {
+        "name": "SNDXDTCH",
+        "objectId": 79,
+        "parentId": -1,
+        "flags": 1024,
+        "byteSize": 96
+      }
+    ],
+    "lights": []
+  },
+  {
+    "hero": "HeroTinker",
+    "model": "Units\\Creeps\\HeroTinker\\HeroTinker.mdx",
+    "chunks": {
+      "VERS": 4,
+      "MODL": 372,
+      "SEQS": 3036,
+      "GLBS": 8,
+      "MTLS": 704,
+      "TEXS": 2412,
+      "TXAN": 208,
+      "GEOS": 169768,
+      "GEOA": 5188,
+      "BONE": 127224,
+      "HELP": 373084,
+      "ATCH": 7824,
+      "PIVT": 3024,
+      "PRE2": 8804,
+      "EVTS": 1136,
+      "CLID": 1064
+    },
+    "attachments": [
+      {
+        "name": "`",
+        "objectId": 0,
+        "parentId": 210,
+        "flags": 129,
+        "byteSize": 460,
+        "path": ""
+      },
+      {
+        "name": "`",
+        "objectId": 0,
+        "parentId": 211,
+        "flags": 132,
+        "byteSize": 460,
+        "path": ""
+      },
+      {
+        "name": "`",
+        "objectId": 0,
+        "parentId": 212,
+        "flags": 133,
+        "byteSize": 460,
+        "path": ""
+      },
+      {
+        "name": "`",
+        "objectId": 0,
+        "parentId": 213,
+        "flags": 24,
+        "byteSize": 460,
+        "path": ""
+      },
+      {
+        "name": "`",
+        "objectId": 0,
+        "parentId": 214,
+        "flags": 126,
+        "byteSize": 460,
+        "path": ""
+      },
+      {
+        "name": "`",
+        "objectId": 0,
+        "parentId": 215,
+        "flags": 155,
+        "byteSize": 460,
+        "path": ""
+      },
+      {
+        "name": "`",
+        "objectId": 0,
+        "parentId": 216,
+        "flags": 158,
+        "byteSize": 460,
+        "path": ""
+      },
+      {
+        "name": "`",
+        "objectId": 0,
+        "parentId": 217,
+        "flags": 172,
+        "byteSize": 484,
+        "path": ""
+      },
+      {
+        "name": "`",
+        "objectId": 0,
+        "parentId": 218,
+        "flags": 175,
+        "byteSize": 484,
+        "path": ""
+      },
+      {
+        "name": "`",
+        "objectId": 0,
+        "parentId": 219,
+        "flags": 176,
+        "byteSize": 484,
+        "path": ""
+      },
+      {
+        "name": "`",
+        "objectId": 0,
+        "parentId": 220,
+        "flags": 169,
+        "byteSize": 484,
+        "path": ""
+      },
+      {
+        "name": "`",
+        "objectId": 0,
+        "parentId": 221,
+        "flags": 83,
+        "byteSize": 484,
+        "path": ""
+      },
+      {
+        "name": "`",
+        "objectId": 0,
+        "parentId": 222,
+        "flags": 4294967295,
+        "byteSize": 364,
+        "path": ""
+      },
+      {
+        "name": "`",
+        "objectId": 0,
+        "parentId": 223,
+        "flags": 4294967295,
+        "byteSize": 364,
+        "path": ""
+      },
+      {
+        "name": "`",
+        "objectId": 0,
+        "parentId": 224,
+        "flags": 4294967295,
+        "byteSize": 364,
+        "path": ""
+      },
+      {
+        "name": "`",
+        "objectId": 0,
+        "parentId": 225,
+        "flags": 4294967295,
+        "byteSize": 364,
+        "path": ""
+      },
+      {
+        "name": "`",
+        "objectId": 0,
+        "parentId": 226,
+        "flags": 4294967295,
+        "byteSize": 364,
+        "path": ""
+      },
+      {
+        "name": "`",
+        "objectId": 0,
+        "parentId": 227,
+        "flags": 4294967295,
+        "byteSize": 364,
+        "path": ""
+      }
+    ],
+    "particleEmitters": [],
+    "particleEmitters2": [
+      {
+        "name": "`",
+        "objectId": 0,
+        "parentId": 228,
+        "flags": 149,
+        "byteSize": 399
+      },
+      {
+        "name": "`",
+        "objectId": 0,
+        "parentId": 229,
+        "flags": 150,
+        "byteSize": 399
+      },
+      {
+        "name": "Ü\u0001",
+        "objectId": 0,
+        "parentId": 230,
+        "flags": 151,
+        "byteSize": 1187
+      },
+      {
+        "name": "Ü\u0001",
+        "objectId": 0,
+        "parentId": 231,
+        "flags": 151,
+        "byteSize": 1187
+      },
+      {
+        "name": "`",
+        "objectId": 0,
+        "parentId": 232,
+        "flags": 161,
+        "byteSize": 415
+      },
+      {
+        "name": "`",
+        "objectId": 0,
+        "parentId": 233,
+        "flags": 162,
+        "byteSize": 415
+      },
+      {
+        "name": "Ì\u0002",
+        "objectId": 0,
+        "parentId": 234,
+        "flags": 166,
+        "byteSize": 1427
+      },
+      {
+        "name": "Ì\u0002",
+        "objectId": 0,
+        "parentId": 235,
+        "flags": 166,
+        "byteSize": 1427
+      },
+      {
+        "name": "`",
+        "objectId": 0,
+        "parentId": 236,
+        "flags": 165,
+        "byteSize": 487
+      },
+      {
+        "name": "`",
+        "objectId": 0,
+        "parentId": 237,
+        "flags": 165,
+        "byteSize": 487
+      },
+      {
+        "name": "`",
+        "objectId": 0,
+        "parentId": 238,
+        "flags": 165,
+        "byteSize": 487
+      },
+      {
+        "name": "`",
+        "objectId": 0,
+        "parentId": 239,
+        "flags": 165,
+        "byteSize": 487
+      }
+    ],
+    "ribbonEmitters": [],
+    "eventObjects": [
+      {
+        "name": "FPTxFBR1",
+        "objectId": 240,
+        "parentId": -1,
+        "flags": 1024,
+        "byteSize": 96
+      }
+    ],
+    "lights": []
+  },
+  {
+    "hero": "HeroWarden",
+    "model": "Units\\NightElf\\HeroWarden\\HeroWarden.mdx",
+    "chunks": {
+      "VERS": 4,
+      "MODL": 372,
+      "SEQS": 1584,
+      "GLBS": 12,
+      "MTLS": 292,
+      "TEXS": 1072,
+      "GEOS": 36697,
+      "GEOA": 380,
+      "BONE": 66100,
+      "HELP": 80704,
+      "ATCH": 3668,
+      "PIVT": 1356,
+      "PRE2": 399,
+      "EVTS": 788,
+      "CLID": 232
+    },
+    "attachments": [
+      {
+        "name": "",
+        "objectId": 0,
+        "parentId": 94,
+        "flags": 4294967295,
+        "byteSize": 420,
+        "path": ""
+      },
+      {
+        "name": "`",
+        "objectId": 0,
+        "parentId": 95,
+        "flags": 4294967295,
+        "byteSize": 364,
+        "path": ""
+      },
+      {
+        "name": "`",
+        "objectId": 0,
+        "parentId": 96,
+        "flags": 63,
+        "byteSize": 412,
+        "path": ""
+      },
+      {
+        "name": "`",
+        "objectId": 0,
+        "parentId": 97,
+        "flags": 66,
+        "byteSize": 412,
+        "path": ""
+      },
+      {
+        "name": "`",
+        "objectId": 0,
+        "parentId": 98,
+        "flags": 70,
+        "byteSize": 412,
+        "path": ""
+      },
+      {
+        "name": "`",
+        "objectId": 0,
+        "parentId": 99,
+        "flags": 13,
+        "byteSize": 412,
+        "path": ""
+      },
+      {
+        "name": "`",
+        "objectId": 0,
+        "parentId": 100,
+        "flags": 71,
+        "byteSize": 412,
+        "path": ""
+      },
+      {
+        "name": "`",
+        "objectId": 0,
+        "parentId": 101,
+        "flags": 74,
+        "byteSize": 412,
+        "path": ""
+      },
+      {
+        "name": "`",
+        "objectId": 0,
+        "parentId": 102,
+        "flags": 67,
+        "byteSize": 412,
+        "path": ""
+      }
+    ],
+    "particleEmitters": [],
+    "particleEmitters2": [
+      {
+        "name": "`",
+        "objectId": 0,
+        "parentId": 103,
+        "flags": 93,
+        "byteSize": 399
+      }
+    ],
+    "ribbonEmitters": [],
+    "eventObjects": [
+      {
+        "name": "SNDxDWRD",
+        "objectId": 104,
+        "parentId": -1,
+        "flags": 1024,
+        "byteSize": 96
+      }
+    ],
+    "lights": []
+  },
+  {
+    "hero": "PandarenBrewmaster",
+    "model": "Units\\Creeps\\PandarenBrewmaster\\PandarenBrewmaster.mdx",
+    "chunks": {
+      "VERS": 4,
+      "MODL": 372,
+      "SEQS": 1452,
+      "GLBS": 8,
+      "MTLS": 276,
+      "TEXS": 1072,
+      "GEOS": 32510,
+      "GEOA": 564,
+      "BONE": 111796,
+      "HELP": 77156,
+      "ATCH": 3500,
+      "PIVT": 1140,
+      "RIBB": 264,
+      "EVTS": 1120,
+      "CLID": 116
+    },
+    "attachments": [
+      {
+        "name": "`",
+        "objectId": 0,
+        "parentId": 74,
+        "flags": 60,
+        "byteSize": 396,
+        "path": ""
+      },
+      {
+        "name": "`",
+        "objectId": 0,
+        "parentId": 75,
+        "flags": 63,
+        "byteSize": 396,
+        "path": ""
+      },
+      {
+        "name": "`",
+        "objectId": 0,
+        "parentId": 76,
+        "flags": 67,
+        "byteSize": 396,
+        "path": ""
+      },
+      {
+        "name": "`",
+        "objectId": 0,
+        "parentId": 77,
+        "flags": 69,
+        "byteSize": 396,
+        "path": ""
+      },
+      {
+        "name": "`",
+        "objectId": 0,
+        "parentId": 78,
+        "flags": 64,
+        "byteSize": 396,
+        "path": ""
+      },
+      {
+        "name": "`",
+        "objectId": 0,
+        "parentId": 79,
+        "flags": 51,
+        "byteSize": 396,
+        "path": ""
+      },
+      {
+        "name": "`",
+        "objectId": 0,
+        "parentId": 80,
+        "flags": 72,
+        "byteSize": 396,
+        "path": ""
+      },
+      {
+        "name": "`",
+        "objectId": 0,
+        "parentId": 81,
+        "flags": 4294967295,
+        "byteSize": 364,
+        "path": ""
+      },
+      {
+        "name": "`",
+        "objectId": 0,
+        "parentId": 82,
+        "flags": 4294967295,
+        "byteSize": 364,
+        "path": ""
+      }
+    ],
+    "particleEmitters": [],
+    "particleEmitters2": [],
+    "ribbonEmitters": [
+      {
+        "name": "`",
+        "objectId": 0,
+        "parentId": 83,
+        "flags": 68,
+        "byteSize": 264
+      }
+    ],
+    "eventObjects": [
+      {
+        "name": "SNDXDPMB",
+        "objectId": 84,
+        "parentId": -1,
+        "flags": 1024,
+        "byteSize": 96
+      }
+    ],
+    "lights": []
+  }
+]

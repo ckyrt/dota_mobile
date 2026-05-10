@@ -1,0 +1,1782 @@
+[
+  {
+    "model": "Units\\Creeps\\Beastmaster\\Beastmaster.mdx",
+    "sequences": [
+      {
+        "name": "walk",
+        "start": 667,
+        "end": 1667,
+        "duration": 1000
+      },
+      {
+        "name": "Stand - 1",
+        "start": 1833,
+        "end": 4833,
+        "duration": 3000
+      },
+      {
+        "name": "Stand - 2",
+        "start": 6667,
+        "end": 9667,
+        "duration": 3000
+      },
+      {
+        "name": "Spell Slam",
+        "start": 10167,
+        "end": 11833,
+        "duration": 1666
+      },
+      {
+        "name": "Attack",
+        "start": 13333,
+        "end": 14300,
+        "duration": 967
+      },
+      {
+        "name": "Spell",
+        "start": 16667,
+        "end": 17633,
+        "duration": 966
+      },
+      {
+        "name": "Attack -2",
+        "start": 18333,
+        "end": 19300,
+        "duration": 967
+      },
+      {
+        "name": "death",
+        "start": 24000,
+        "end": 27667,
+        "duration": 3667
+      },
+      {
+        "name": "Dissipate",
+        "start": 30000,
+        "end": 32000,
+        "duration": 2000
+      },
+      {
+        "name": "Stand Ready",
+        "start": 33333,
+        "end": 34333,
+        "duration": 1000
+      }
+    ]
+  },
+  {
+    "model": "Units\\Creeps\\HeroGoblinAlchemist\\HeroGoblinAlchemist.mdx",
+    "sequences": [
+      {
+        "name": "Stand",
+        "start": 333,
+        "end": 1567,
+        "duration": 1234
+      },
+      {
+        "name": "Stand 2",
+        "start": 1667,
+        "end": 5167,
+        "duration": 3500
+      },
+      {
+        "name": "Stand 3",
+        "start": 5333,
+        "end": 6967,
+        "duration": 1634
+      },
+      {
+        "name": "attack one -1 NEW",
+        "start": 7167,
+        "end": 8500,
+        "duration": 1333
+      },
+      {
+        "name": "Walk 1",
+        "start": 9333,
+        "end": 10333,
+        "duration": 1000
+      },
+      {
+        "name": "attack one - 2 NEW",
+        "start": 11500,
+        "end": 12833,
+        "duration": 1333
+      },
+      {
+        "name": "Monkey",
+        "start": 13000,
+        "end": 14667,
+        "duration": 1667
+      },
+      {
+        "name": "Attack two Spell - New",
+        "start": 16000,
+        "end": 17333,
+        "duration": 1333
+      },
+      {
+        "name": "Spell Channel",
+        "start": 18000,
+        "end": 20000,
+        "duration": 2000
+      },
+      {
+        "name": "Death",
+        "start": 21500,
+        "end": 25167,
+        "duration": 3667
+      },
+      {
+        "name": "Dissipate",
+        "start": 26667,
+        "end": 28667,
+        "duration": 2000
+      },
+      {
+        "name": "stand - 4",
+        "start": 30000,
+        "end": 32467,
+        "duration": 2467
+      },
+      {
+        "name": "Morph",
+        "start": 130000,
+        "end": 130333,
+        "duration": 333
+      },
+      {
+        "name": "Alternate Stand",
+        "start": 133333,
+        "end": 134567,
+        "duration": 1234
+      },
+      {
+        "name": "Alternate Stand",
+        "start": 136667,
+        "end": 139133,
+        "duration": 2466
+      },
+      {
+        "name": "alternate Walk",
+        "start": 145033,
+        "end": 146033,
+        "duration": 1000
+      },
+      {
+        "name": "Attack Two Spell Alternate",
+        "start": 146667,
+        "end": 148000,
+        "duration": 1333
+      },
+      {
+        "name": "Spell Channel Alternate",
+        "start": 148333,
+        "end": 150333,
+        "duration": 2000
+      },
+      {
+        "name": "attack one alternate",
+        "start": 151667,
+        "end": 153000,
+        "duration": 1333
+      },
+      {
+        "name": "Attack One alternate - 2",
+        "start": 153333,
+        "end": 154667,
+        "duration": 1334
+      },
+      {
+        "name": "Attack One Alternate - 3",
+        "start": 156667,
+        "end": 158000,
+        "duration": 1333
+      },
+      {
+        "name": "Death alternate",
+        "start": 166667,
+        "end": 170333,
+        "duration": 3666
+      },
+      {
+        "name": "Dissipate alternate",
+        "start": 171333,
+        "end": 173333,
+        "duration": 2000
+      },
+      {
+        "name": "Morph Alternate",
+        "start": 176667,
+        "end": 177000,
+        "duration": 333
+      }
+    ]
+  },
+  {
+    "model": "Units\\Creeps\\HeroTinker\\HeroTinker.mdx",
+    "sequences": [
+      {
+        "name": "Walk",
+        "start": 3333,
+        "end": 4333,
+        "duration": 1000
+      },
+      {
+        "name": "Stand",
+        "start": 5667,
+        "end": 7000,
+        "duration": 1333
+      },
+      {
+        "name": "Stand - 2",
+        "start": 10333,
+        "end": 11667,
+        "duration": 1334
+      },
+      {
+        "name": "death",
+        "start": 16667,
+        "end": 17833,
+        "duration": 1166
+      },
+      {
+        "name": "Dissipate",
+        "start": 18667,
+        "end": 20667,
+        "duration": 2000
+      },
+      {
+        "name": "Attack - 1",
+        "start": 23333,
+        "end": 24433,
+        "duration": 1100
+      },
+      {
+        "name": "Stand Ready",
+        "start": 26667,
+        "end": 27333,
+        "duration": 666
+      },
+      {
+        "name": "Spell One",
+        "start": 28333,
+        "end": 30067,
+        "duration": 1734
+      },
+      {
+        "name": "Spell Two",
+        "start": 31667,
+        "end": 34000,
+        "duration": 2333
+      },
+      {
+        "name": "Spell Three",
+        "start": 35000,
+        "end": 37933,
+        "duration": 2933
+      },
+      {
+        "name": "Spell Slam",
+        "start": 40000,
+        "end": 41000,
+        "duration": 1000
+      },
+      {
+        "name": "Morph",
+        "start": 50000,
+        "end": 51500,
+        "duration": 1500
+      },
+      {
+        "name": "Morph Alternate",
+        "start": 53333,
+        "end": 54833,
+        "duration": 1500
+      },
+      {
+        "name": "Walk Alternate",
+        "start": 66467,
+        "end": 67467,
+        "duration": 1000
+      },
+      {
+        "name": "Stand Alternate",
+        "start": 69800,
+        "end": 70733,
+        "duration": 933
+      },
+      {
+        "name": "Stand Alternate - 2",
+        "start": 71467,
+        "end": 74800,
+        "duration": 3333
+      },
+      {
+        "name": "Attack Alternate - 1",
+        "start": 76467,
+        "end": 77567,
+        "duration": 1100
+      },
+      {
+        "name": "Spell One Alternate",
+        "start": 81467,
+        "end": 83200,
+        "duration": 1733
+      },
+      {
+        "name": "Spell Two Alternate",
+        "start": 84800,
+        "end": 87133,
+        "duration": 2333
+      },
+      {
+        "name": "Spell Three Alternate",
+        "start": 91467,
+        "end": 94400,
+        "duration": 2933
+      },
+      {
+        "name": "Spell Slam Alternate",
+        "start": 96467,
+        "end": 97467,
+        "duration": 1000
+      },
+      {
+        "name": "Death Alternate",
+        "start": 98333,
+        "end": 100500,
+        "duration": 2167
+      },
+      {
+        "name": "Decay Alternate",
+        "start": 101333,
+        "end": 103333,
+        "duration": 2000
+      }
+    ]
+  },
+  {
+    "model": "Units\\Creeps\\PandarenBrewmaster\\PandarenBrewmaster.mdx",
+    "sequences": [
+      {
+        "name": "walk",
+        "start": 667,
+        "end": 1333,
+        "duration": 666
+      },
+      {
+        "name": "Stand - 1",
+        "start": 1833,
+        "end": 4833,
+        "duration": 3000
+      },
+      {
+        "name": "Stand - 2",
+        "start": 6667,
+        "end": 9667,
+        "duration": 3000
+      },
+      {
+        "name": "Spell Slam",
+        "start": 10333,
+        "end": 12333,
+        "duration": 2000
+      },
+      {
+        "name": "Spell",
+        "start": 13333,
+        "end": 14300,
+        "duration": 967
+      },
+      {
+        "name": "Attack",
+        "start": 16667,
+        "end": 17633,
+        "duration": 966
+      },
+      {
+        "name": "Attack -2",
+        "start": 18333,
+        "end": 19300,
+        "duration": 967
+      },
+      {
+        "name": "Death",
+        "start": 24000,
+        "end": 26667,
+        "duration": 2667
+      },
+      {
+        "name": "Dissipate",
+        "start": 30000,
+        "end": 32000,
+        "duration": 2000
+      },
+      {
+        "name": "Stand Ready",
+        "start": 33333,
+        "end": 34333,
+        "duration": 1000
+      },
+      {
+        "name": "Spell Throw",
+        "start": 35000,
+        "end": 36667,
+        "duration": 1667
+      }
+    ]
+  },
+  {
+    "model": "Units\\Human\\HeroArchMage\\HeroArchMage.mdx",
+    "sequences": [
+      {
+        "name": "Walk",
+        "start": 333,
+        "end": 1033,
+        "duration": 700
+      },
+      {
+        "name": "Stand 1",
+        "start": 1800,
+        "end": 4633,
+        "duration": 2833
+      },
+      {
+        "name": "Stand 2",
+        "start": 5800,
+        "end": 9133,
+        "duration": 3333
+      },
+      {
+        "name": "Stand Victory",
+        "start": 9800,
+        "end": 12033,
+        "duration": 2233
+      },
+      {
+        "name": "Attack - 1",
+        "start": 12800,
+        "end": 14200,
+        "duration": 1400
+      },
+      {
+        "name": "Stand 3",
+        "start": 15700,
+        "end": 19367,
+        "duration": 3667
+      },
+      {
+        "name": "Spell",
+        "start": 26667,
+        "end": 29367,
+        "duration": 2700
+      },
+      {
+        "name": "Death",
+        "start": 30667,
+        "end": 33467,
+        "duration": 2800
+      },
+      {
+        "name": "Dissipate",
+        "start": 40133,
+        "end": 42133,
+        "duration": 2000
+      },
+      {
+        "name": "Stand Channel",
+        "start": 53467,
+        "end": 54467,
+        "duration": 1000
+      }
+    ]
+  },
+  {
+    "model": "Units\\Human\\HeroBloodElf\\HeroBloodElf.mdx",
+    "sequences": [
+      {
+        "name": "Stand",
+        "start": 1500,
+        "end": 3000,
+        "duration": 1500
+      },
+      {
+        "name": "stand - 3",
+        "start": 3333,
+        "end": 6667,
+        "duration": 3334
+      },
+      {
+        "name": "Walk",
+        "start": 9667,
+        "end": 10600,
+        "duration": 933
+      },
+      {
+        "name": "Stand - 1",
+        "start": 14000,
+        "end": 18667,
+        "duration": 4667
+      },
+      {
+        "name": "Attack",
+        "start": 20000,
+        "end": 21500,
+        "duration": 1500
+      },
+      {
+        "name": "Attack - 1",
+        "start": 23333,
+        "end": 24833,
+        "duration": 1500
+      },
+      {
+        "name": "Spell",
+        "start": 26667,
+        "end": 28167,
+        "duration": 1500
+      },
+      {
+        "name": "Attack - 3",
+        "start": 30000,
+        "end": 31167,
+        "duration": 1167
+      },
+      {
+        "name": "Spell Channel",
+        "start": 33333,
+        "end": 35333,
+        "duration": 2000
+      },
+      {
+        "name": "Death",
+        "start": 40000,
+        "end": 43000,
+        "duration": 3000
+      },
+      {
+        "name": "Dissipate",
+        "start": 43333,
+        "end": 45333,
+        "duration": 2000
+      }
+    ]
+  },
+  {
+    "model": "Units\\Human\\HeroMountainKing\\HeroMountainKing.mdx",
+    "sequences": [
+      {
+        "name": "Stand - 1",
+        "start": 167,
+        "end": 1667,
+        "duration": 1500
+      },
+      {
+        "name": "Stand Ready",
+        "start": 2000,
+        "end": 3500,
+        "duration": 1500
+      },
+      {
+        "name": "Stand - 2",
+        "start": 3667,
+        "end": 5967,
+        "duration": 2300
+      },
+      {
+        "name": "Stand - 3",
+        "start": 6133,
+        "end": 9300,
+        "duration": 3167
+      },
+      {
+        "name": "Stand - 4",
+        "start": 9433,
+        "end": 14800,
+        "duration": 5367
+      },
+      {
+        "name": "Attack -1",
+        "start": 14967,
+        "end": 15967,
+        "duration": 1000
+      },
+      {
+        "name": "Attack -2",
+        "start": 16500,
+        "end": 17500,
+        "duration": 1000
+      },
+      {
+        "name": "Walk",
+        "start": 18333,
+        "end": 19167,
+        "duration": 834
+      },
+      {
+        "name": "Death",
+        "start": 19333,
+        "end": 21833,
+        "duration": 2500
+      },
+      {
+        "name": "Spell Throw",
+        "start": 23367,
+        "end": 24733,
+        "duration": 1366
+      },
+      {
+        "name": "Spell Slam",
+        "start": 25300,
+        "end": 26200,
+        "duration": 900
+      },
+      {
+        "name": "Dissipate",
+        "start": 30100,
+        "end": 32100,
+        "duration": 2000
+      },
+      {
+        "name": "Attack Slam",
+        "start": 32633,
+        "end": 33633,
+        "duration": 1000
+      },
+      {
+        "name": "Alternate Stand - 1",
+        "start": 65167,
+        "end": 66667,
+        "duration": 1500
+      },
+      {
+        "name": "Alternate Ready",
+        "start": 67000,
+        "end": 68500,
+        "duration": 1500
+      },
+      {
+        "name": "Alternate Stand - 2",
+        "start": 68667,
+        "end": 70967,
+        "duration": 2300
+      },
+      {
+        "name": "Alternate Stand - 3",
+        "start": 71133,
+        "end": 74300,
+        "duration": 3167
+      },
+      {
+        "name": "Alternate Stand - 4",
+        "start": 74433,
+        "end": 79800,
+        "duration": 5367
+      },
+      {
+        "name": "Alternate Attack -1",
+        "start": 79967,
+        "end": 80967,
+        "duration": 1000
+      },
+      {
+        "name": "Alternate Attack -2",
+        "start": 81500,
+        "end": 82500,
+        "duration": 1000
+      },
+      {
+        "name": "Alternate Walk",
+        "start": 83333,
+        "end": 84167,
+        "duration": 834
+      },
+      {
+        "name": "Alternate Death",
+        "start": 84333,
+        "end": 86833,
+        "duration": 2500
+      },
+      {
+        "name": "Alternate Spell Throw",
+        "start": 88367,
+        "end": 89733,
+        "duration": 1366
+      },
+      {
+        "name": "Alternate Spell Slam",
+        "start": 90300,
+        "end": 91200,
+        "duration": 900
+      },
+      {
+        "name": "Alternate Dissipate",
+        "start": 95100,
+        "end": 97100,
+        "duration": 2000
+      },
+      {
+        "name": "Attack Slam Alternate",
+        "start": 98433,
+        "end": 99433,
+        "duration": 1000
+      },
+      {
+        "name": "Morph Alternate",
+        "start": 99667,
+        "end": 100000,
+        "duration": 333
+      }
+    ]
+  },
+  {
+    "model": "Units\\Human\\HeroPaladin\\HeroPaladin.mdx",
+    "sequences": [
+      {
+        "name": "Stand - 1",
+        "start": 3333,
+        "end": 6667,
+        "duration": 3334
+      },
+      {
+        "name": "Stand - 2",
+        "start": 10000,
+        "end": 16667,
+        "duration": 6667
+      },
+      {
+        "name": "Stand - 3",
+        "start": 20000,
+        "end": 26667,
+        "duration": 6667
+      },
+      {
+        "name": "Stand Ready",
+        "start": 30000,
+        "end": 31000,
+        "duration": 1000
+      },
+      {
+        "name": "Attack - 1",
+        "start": 33333,
+        "end": 34333,
+        "duration": 1000
+      },
+      {
+        "name": "Attack - 2",
+        "start": 36667,
+        "end": 37833,
+        "duration": 1166
+      },
+      {
+        "name": "Death",
+        "start": 40000,
+        "end": 41500,
+        "duration": 1500
+      },
+      {
+        "name": "Stand Victory",
+        "start": 46667,
+        "end": 49333,
+        "duration": 2666
+      },
+      {
+        "name": "Spell",
+        "start": 53333,
+        "end": 55500,
+        "duration": 2167
+      },
+      {
+        "name": "Stand Channel",
+        "start": 60000,
+        "end": 61667,
+        "duration": 1667
+      },
+      {
+        "name": "Stand Hit",
+        "start": 66667,
+        "end": 67167,
+        "duration": 500
+      },
+      {
+        "name": "Dissipate",
+        "start": 73333,
+        "end": 75333,
+        "duration": 2000
+      },
+      {
+        "name": "Walk",
+        "start": 126667,
+        "end": 127433,
+        "duration": 766
+      }
+    ]
+  },
+  {
+    "model": "Units\\NightElf\\HeroDemonHunter\\HeroDemonHunter.mdx",
+    "sequences": [
+      {
+        "name": "Stand",
+        "start": 167,
+        "end": 1567,
+        "duration": 1400
+      },
+      {
+        "name": "Stand 2",
+        "start": 1733,
+        "end": 3733,
+        "duration": 2000
+      },
+      {
+        "name": "Stand 3",
+        "start": 4067,
+        "end": 8100,
+        "duration": 4033
+      },
+      {
+        "name": "Stand 4",
+        "start": 8433,
+        "end": 14167,
+        "duration": 5734
+      },
+      {
+        "name": "Stand Ready",
+        "start": 17367,
+        "end": 18133,
+        "duration": 766
+      },
+      {
+        "name": "Attack",
+        "start": 18467,
+        "end": 19367,
+        "duration": 900
+      },
+      {
+        "name": "Attack 2",
+        "start": 19700,
+        "end": 20600,
+        "duration": 900
+      },
+      {
+        "name": "Death",
+        "start": 20933,
+        "end": 25033,
+        "duration": 4100
+      },
+      {
+        "name": "Walk",
+        "start": 26033,
+        "end": 26900,
+        "duration": 867
+      },
+      {
+        "name": "Spell Throw",
+        "start": 27533,
+        "end": 28433,
+        "duration": 900
+      },
+      {
+        "name": "Dissipate",
+        "start": 28867,
+        "end": 30867,
+        "duration": 2000
+      },
+      {
+        "name": "Spell",
+        "start": 34667,
+        "end": 35433,
+        "duration": 766
+      },
+      {
+        "name": "Stand Channel",
+        "start": 36100,
+        "end": 37333,
+        "duration": 1233
+      },
+      {
+        "name": "Stand Alternate",
+        "start": 53667,
+        "end": 54600,
+        "duration": 933
+      },
+      {
+        "name": "Walk Alternate",
+        "start": 55667,
+        "end": 56433,
+        "duration": 766
+      },
+      {
+        "name": "Attack Alternate",
+        "start": 57067,
+        "end": 58000,
+        "duration": 933
+      },
+      {
+        "name": "Spell Alternate",
+        "start": 58200,
+        "end": 59133,
+        "duration": 933
+      },
+      {
+        "name": "Stand Ready Alternate",
+        "start": 59367,
+        "end": 60100,
+        "duration": 733
+      },
+      {
+        "name": "Death Alternate",
+        "start": 61033,
+        "end": 62800,
+        "duration": 1767
+      },
+      {
+        "name": "Dissipate Alternate",
+        "start": 64333,
+        "end": 66333,
+        "duration": 2000
+      },
+      {
+        "name": "Morph",
+        "start": 70533,
+        "end": 72033,
+        "duration": 1500
+      },
+      {
+        "name": "Morph Alternate",
+        "start": 73067,
+        "end": 74533,
+        "duration": 1466
+      }
+    ]
+  },
+  {
+    "model": "Units\\NightElf\\HeroKeeperoftheGrove\\HeroKeeperoftheGrove.mdx",
+    "sequences": [
+      {
+        "name": "Stand - 1",
+        "start": 1667,
+        "end": 3333,
+        "duration": 1666
+      },
+      {
+        "name": "Attack -1",
+        "start": 12500,
+        "end": 13667,
+        "duration": 1167
+      },
+      {
+        "name": "Walk",
+        "start": 20000,
+        "end": 21200,
+        "duration": 1200
+      },
+      {
+        "name": "Death",
+        "start": 30633,
+        "end": 33967,
+        "duration": 3334
+      },
+      {
+        "name": "Spell",
+        "start": 34633,
+        "end": 36133,
+        "duration": 1500
+      },
+      {
+        "name": "Stand -2",
+        "start": 40633,
+        "end": 43967,
+        "duration": 3334
+      },
+      {
+        "name": "Stand -3",
+        "start": 47967,
+        "end": 51300,
+        "duration": 3333
+      },
+      {
+        "name": "Stand Ready",
+        "start": 67300,
+        "end": 68967,
+        "duration": 1667
+      },
+      {
+        "name": "Dissipate",
+        "start": 130633,
+        "end": 133300,
+        "duration": 2667
+      },
+      {
+        "name": "Stand Channel",
+        "start": 140633,
+        "end": 142300,
+        "duration": 1667
+      },
+      {
+        "name": "Attack -2",
+        "start": 147300,
+        "end": 148467,
+        "duration": 1167
+      },
+      {
+        "name": "Stand Victory",
+        "start": 148967,
+        "end": 152300,
+        "duration": 3333
+      }
+    ]
+  },
+  {
+    "model": "Units\\NightElf\\HeroMoonPriestess\\HeroMoonPriestess.mdx",
+    "sequences": [
+      {
+        "name": "Stand",
+        "start": 333,
+        "end": 1667,
+        "duration": 1334
+      },
+      {
+        "name": "Spell",
+        "start": 2100,
+        "end": 3433,
+        "duration": 1333
+      },
+      {
+        "name": "Stand 2",
+        "start": 3900,
+        "end": 6567,
+        "duration": 2667
+      },
+      {
+        "name": "Stand 3",
+        "start": 6767,
+        "end": 9467,
+        "duration": 2700
+      },
+      {
+        "name": "Stand Ready",
+        "start": 12033,
+        "end": 13033,
+        "duration": 1000
+      },
+      {
+        "name": "Attack",
+        "start": 14100,
+        "end": 15100,
+        "duration": 1000
+      },
+      {
+        "name": "Walk",
+        "start": 19733,
+        "end": 20367,
+        "duration": 634
+      },
+      {
+        "name": "Death",
+        "start": 23167,
+        "end": 25167,
+        "duration": 2000
+      },
+      {
+        "name": "Dissipate",
+        "start": 27600,
+        "end": 29600,
+        "duration": 2000
+      }
+    ]
+  },
+  {
+    "model": "Units\\NightElf\\HeroWarden\\HeroWarden.mdx",
+    "sequences": [
+      {
+        "name": "Stand - 1",
+        "start": 3333,
+        "end": 4667,
+        "duration": 1334
+      },
+      {
+        "name": "Stand - 2",
+        "start": 13333,
+        "end": 17767,
+        "duration": 4434
+      },
+      {
+        "name": "Walk",
+        "start": 26667,
+        "end": 27833,
+        "duration": 1166
+      },
+      {
+        "name": "Death",
+        "start": 30300,
+        "end": 31300,
+        "duration": 1000
+      },
+      {
+        "name": "Stand Ready",
+        "start": 33467,
+        "end": 34467,
+        "duration": 1000
+      },
+      {
+        "name": "Attack - 2",
+        "start": 35800,
+        "end": 36967,
+        "duration": 1167
+      },
+      {
+        "name": "Spell Slam",
+        "start": 38133,
+        "end": 39333,
+        "duration": 1200
+      },
+      {
+        "name": "Spell",
+        "start": 40467,
+        "end": 41667,
+        "duration": 1200
+      },
+      {
+        "name": "Spell Throw",
+        "start": 43467,
+        "end": 43800,
+        "duration": 333
+      },
+      {
+        "name": "Attack - 1",
+        "start": 46667,
+        "end": 47633,
+        "duration": 966
+      },
+      {
+        "name": "Dissipate",
+        "start": 50000,
+        "end": 52667,
+        "duration": 2667
+      },
+      {
+        "name": "Stand Channel",
+        "start": 200000,
+        "end": 202000,
+        "duration": 2000
+      }
+    ]
+  },
+  {
+    "model": "Units\\Orc\\HeroBladeMaster\\HeroBladeMaster.mdx",
+    "sequences": [
+      {
+        "name": "Stand - 2",
+        "start": 2333,
+        "end": 5867,
+        "duration": 3534
+      },
+      {
+        "name": "Stand cinematic",
+        "start": 6000,
+        "end": 11467,
+        "duration": 5467
+      },
+      {
+        "name": "Attack",
+        "start": 14333,
+        "end": 15500,
+        "duration": 1167
+      },
+      {
+        "name": "Attack Slam",
+        "start": 17000,
+        "end": 18133,
+        "duration": 1133
+      },
+      {
+        "name": "Stand - 4",
+        "start": 18333,
+        "end": 19867,
+        "duration": 1534
+      },
+      {
+        "name": "Death",
+        "start": 22000,
+        "end": 23900,
+        "duration": 1900
+      },
+      {
+        "name": "Walk",
+        "start": 28767,
+        "end": 29500,
+        "duration": 733
+      },
+      {
+        "name": "Stand",
+        "start": 30500,
+        "end": 31667,
+        "duration": 1167
+      },
+      {
+        "name": "Attack 2",
+        "start": 31833,
+        "end": 32967,
+        "duration": 1134
+      },
+      {
+        "name": "Stand Ready",
+        "start": 33133,
+        "end": 34533,
+        "duration": 1400
+      },
+      {
+        "name": "Stand Victory",
+        "start": 36200,
+        "end": 39300,
+        "duration": 3100
+      },
+      {
+        "name": "Dissipate",
+        "start": 50133,
+        "end": 53500,
+        "duration": 3367
+      },
+      {
+        "name": "Portrait 1",
+        "start": 54567,
+        "end": 56267,
+        "duration": 1700
+      },
+      {
+        "name": "Attack Walk Stand Spin",
+        "start": 56667,
+        "end": 57100,
+        "duration": 433
+      }
+    ]
+  },
+  {
+    "model": "Units\\Orc\\HeroFarSeer\\HeroFarSeer.mdx",
+    "sequences": [
+      {
+        "name": "nothing",
+        "start": 4294967129,
+        "end": 0,
+        "duration": -4294967129
+      },
+      {
+        "name": "Stand",
+        "start": 333,
+        "end": 1700,
+        "duration": 1367
+      },
+      {
+        "name": "Stand - 2",
+        "start": 2833,
+        "end": 6167,
+        "duration": 3334
+      },
+      {
+        "name": "Walk",
+        "start": 7500,
+        "end": 8400,
+        "duration": 900
+      },
+      {
+        "name": "Stand Ready",
+        "start": 13567,
+        "end": 15233,
+        "duration": 1666
+      },
+      {
+        "name": "Spell Chain Lightning",
+        "start": 16833,
+        "end": 18200,
+        "duration": 1367
+      },
+      {
+        "name": "Attack -1",
+        "start": 31267,
+        "end": 32067,
+        "duration": 800
+      },
+      {
+        "name": "Death",
+        "start": 34933,
+        "end": 36800,
+        "duration": 1867
+      },
+      {
+        "name": "Dissipate",
+        "start": 37333,
+        "end": 39333,
+        "duration": 2000
+      },
+      {
+        "name": "Spell",
+        "start": 42767,
+        "end": 45500,
+        "duration": 2733
+      }
+    ]
+  },
+  {
+    "model": "Units\\Orc\\HeroShadowHunter\\HeroShadowHunter.mdx",
+    "sequences": [
+      {
+        "name": "Walk",
+        "start": 333,
+        "end": 1133,
+        "duration": 800
+      },
+      {
+        "name": "Stand -1",
+        "start": 2133,
+        "end": 3133,
+        "duration": 1000
+      },
+      {
+        "name": "Stand -2",
+        "start": 3800,
+        "end": 7033,
+        "duration": 3233
+      },
+      {
+        "name": "Spell Throw",
+        "start": 8800,
+        "end": 11900,
+        "duration": 3100
+      },
+      {
+        "name": "Death",
+        "start": 16967,
+        "end": 20733,
+        "duration": 3766
+      },
+      {
+        "name": "Stand -3",
+        "start": 20967,
+        "end": 25167,
+        "duration": 4200
+      },
+      {
+        "name": "Stand -4",
+        "start": 28000,
+        "end": 34333,
+        "duration": 6333
+      },
+      {
+        "name": "Stand Ready",
+        "start": 37000,
+        "end": 38000,
+        "duration": 1000
+      },
+      {
+        "name": "Spell",
+        "start": 51667,
+        "end": 53333,
+        "duration": 1666
+      },
+      {
+        "name": "Stand  Hit",
+        "start": 55167,
+        "end": 55667,
+        "duration": 500
+      },
+      {
+        "name": "Attack",
+        "start": 58500,
+        "end": 60067,
+        "duration": 1567
+      },
+      {
+        "name": "Stand  Victory",
+        "start": 61167,
+        "end": 64167,
+        "duration": 3000
+      },
+      {
+        "name": "Dissipate",
+        "start": 65167,
+        "end": 66833,
+        "duration": 1666
+      },
+      {
+        "name": "Stand Channel",
+        "start": 86667,
+        "end": 89367,
+        "duration": 2700
+      }
+    ]
+  },
+  {
+    "model": "Units\\Orc\\HeroTaurenChieftain\\HeroTaurenChieftain.mdx",
+    "sequences": [
+      {
+        "name": "Stand -1",
+        "start": 3333,
+        "end": 6000,
+        "duration": 2667
+      },
+      {
+        "name": "Stand - 2",
+        "start": 7333,
+        "end": 15567,
+        "duration": 8234
+      },
+      {
+        "name": "Stand - 3",
+        "start": 20000,
+        "end": 27733,
+        "duration": 7733
+      },
+      {
+        "name": "Walk",
+        "start": 30000,
+        "end": 31000,
+        "duration": 1000
+      },
+      {
+        "name": "Stand Ready",
+        "start": 33333,
+        "end": 35333,
+        "duration": 2000
+      },
+      {
+        "name": "Attack - 1",
+        "start": 36667,
+        "end": 38000,
+        "duration": 1333
+      },
+      {
+        "name": "Attack - 2",
+        "start": 40000,
+        "end": 41467,
+        "duration": 1467
+      },
+      {
+        "name": "Stand Victory",
+        "start": 46667,
+        "end": 49667,
+        "duration": 3000
+      },
+      {
+        "name": "Death",
+        "start": 53333,
+        "end": 55333,
+        "duration": 2000
+      },
+      {
+        "name": "Spell Slam",
+        "start": 70000,
+        "end": 71167,
+        "duration": 1167
+      },
+      {
+        "name": "Attack Slam",
+        "start": 113333,
+        "end": 114600,
+        "duration": 1267
+      },
+      {
+        "name": "Dissipate",
+        "start": 120000,
+        "end": 122000,
+        "duration": 2000
+      }
+    ]
+  },
+  {
+    "model": "Units\\Undead\\HeroCryptLord\\HeroCryptLord.mdx",
+    "sequences": [
+      {
+        "name": "Stand",
+        "start": 3333,
+        "end": 4333,
+        "duration": 1000
+      },
+      {
+        "name": "Stand - 2",
+        "start": 6667,
+        "end": 12633,
+        "duration": 5966
+      },
+      {
+        "name": "Walk",
+        "start": 29633,
+        "end": 30633,
+        "duration": 1000
+      },
+      {
+        "name": "Death",
+        "start": 33400,
+        "end": 36433,
+        "duration": 3033
+      },
+      {
+        "name": "Attack",
+        "start": 40000,
+        "end": 41000,
+        "duration": 1000
+      },
+      {
+        "name": "Attack - 2",
+        "start": 42000,
+        "end": 43000,
+        "duration": 1000
+      },
+      {
+        "name": "Spell Channel",
+        "start": 43333,
+        "end": 44333,
+        "duration": 1000
+      },
+      {
+        "name": "Spell Throw",
+        "start": 45000,
+        "end": 46267,
+        "duration": 1267
+      },
+      {
+        "name": "Morph",
+        "start": 46667,
+        "end": 47667,
+        "duration": 1000
+      },
+      {
+        "name": "ONHOLDStand Spell Defend Alternate",
+        "start": 48333,
+        "end": 48667,
+        "duration": 334
+      },
+      {
+        "name": "Morph Defend",
+        "start": 50000,
+        "end": 51200,
+        "duration": 1200
+      },
+      {
+        "name": "Spell",
+        "start": 53333,
+        "end": 54533,
+        "duration": 1200
+      },
+      {
+        "name": "Spell Alternate",
+        "start": 55000,
+        "end": 56200,
+        "duration": 1200
+      },
+      {
+        "name": "Walk Alternate",
+        "start": 56667,
+        "end": 57667,
+        "duration": 1000
+      },
+      {
+        "name": "Stand Alternate",
+        "start": 60000,
+        "end": 61000,
+        "duration": 1000
+      },
+      {
+        "name": "Attack Alternate",
+        "start": 63333,
+        "end": 64333,
+        "duration": 1000
+      },
+      {
+        "name": "Dissipate",
+        "start": 65000,
+        "end": 67000,
+        "duration": 2000
+      }
+    ]
+  },
+  {
+    "model": "Units\\Undead\\HeroDeathKnight\\HeroDeathKnight.mdx",
+    "sequences": [
+      {
+        "name": "Walk",
+        "start": 333,
+        "end": 900,
+        "duration": 567
+      },
+      {
+        "name": "Stand -2",
+        "start": 1667,
+        "end": 4500,
+        "duration": 2833
+      },
+      {
+        "name": "Stand -1",
+        "start": 9667,
+        "end": 13333,
+        "duration": 3666
+      },
+      {
+        "name": "Spell - 1",
+        "start": 16667,
+        "end": 18167,
+        "duration": 1500
+      },
+      {
+        "name": "Attack -1",
+        "start": 23700,
+        "end": 24667,
+        "duration": 967
+      },
+      {
+        "name": "Death",
+        "start": 29600,
+        "end": 31767,
+        "duration": 2167
+      },
+      {
+        "name": "Stand Ready",
+        "start": 36667,
+        "end": 38167,
+        "duration": 1500
+      },
+      {
+        "name": "Dissipate",
+        "start": 250633,
+        "end": 252633,
+        "duration": 2000
+      }
+    ]
+  },
+  {
+    "model": "Units\\Undead\\HeroDreadLord\\HeroDreadLord.mdx",
+    "sequences": [
+      {
+        "name": "Stand",
+        "start": 167,
+        "end": 1667,
+        "duration": 1500
+      },
+      {
+        "name": "Stand Ready",
+        "start": 2000,
+        "end": 3500,
+        "duration": 1500
+      },
+      {
+        "name": "Stand - 2",
+        "start": 3667,
+        "end": 6600,
+        "duration": 2933
+      },
+      {
+        "name": "Stand - 3",
+        "start": 6800,
+        "end": 9733,
+        "duration": 2933
+      },
+      {
+        "name": "Spell",
+        "start": 10000,
+        "end": 11833,
+        "duration": 1833
+      },
+      {
+        "name": "Walk",
+        "start": 13000,
+        "end": 14000,
+        "duration": 1000
+      },
+      {
+        "name": "Spell Slam",
+        "start": 16500,
+        "end": 18500,
+        "duration": 2000
+      },
+      {
+        "name": "Death",
+        "start": 18667,
+        "end": 21000,
+        "duration": 2333
+      },
+      {
+        "name": "Dissipate",
+        "start": 32400,
+        "end": 35733,
+        "duration": 3333
+      },
+      {
+        "name": "Attack - 1",
+        "start": 51833,
+        "end": 52933,
+        "duration": 1100
+      },
+      {
+        "name": "Attack - 2",
+        "start": 55167,
+        "end": 56267,
+        "duration": 1100
+      }
+    ]
+  },
+  {
+    "model": "Units\\Undead\\HeroLich\\HeroLich.mdx",
+    "sequences": [
+      {
+        "name": "Stand",
+        "start": 167,
+        "end": 1667,
+        "duration": 1500
+      },
+      {
+        "name": "Stand Ready",
+        "start": 2000,
+        "end": 3500,
+        "duration": 1500
+      },
+      {
+        "name": "Stand - 2",
+        "start": 3667,
+        "end": 8167,
+        "duration": 4500
+      },
+      {
+        "name": "Stand - 3",
+        "start": 8333,
+        "end": 11333,
+        "duration": 3000
+      },
+      {
+        "name": "Walk",
+        "start": 14633,
+        "end": 16500,
+        "duration": 1867
+      },
+      {
+        "name": "Stand Channel",
+        "start": 21367,
+        "end": 23233,
+        "duration": 1866
+      },
+      {
+        "name": "Attack",
+        "start": 35833,
+        "end": 36833,
+        "duration": 1000
+      },
+      {
+        "name": "Spell",
+        "start": 38500,
+        "end": 40000,
+        "duration": 1500
+      },
+      {
+        "name": "Death",
+        "start": 41833,
+        "end": 43500,
+        "duration": 1667
+      },
+      {
+        "name": "Dissipate",
+        "start": 45167,
+        "end": 47167,
+        "duration": 2000
+      }
+    ]
+  }
+]

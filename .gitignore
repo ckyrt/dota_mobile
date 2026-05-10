@@ -1,0 +1,25 @@
+# Large local Warcraft III / DotA source assets
+raw/
+models/original/
+extracted/
+
+# Generated conversion output
+exports/gltf/
+web_viewer/public/gltf/
+
+# Dependencies and build caches
+web_viewer/node_modules/
+web_viewer/dist/
+web_viewer/.vite/
+web_viewer/public/.vite/
+
+# Tool build output
+tools/**/bin/
+tools/**/obj/
+
+# Local runtime noise
+__pycache__/
+*.py[cod]
+.DS_Store
+Thumbs.db
+*.log

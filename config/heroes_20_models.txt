@@ -1,0 +1,23 @@
+# 20 starter hero-like Warcraft III models for DotA model/animation study.
+# Lines may contain comments after '#'.
+
+Units\NightElf\HeroDemonHunter\HeroDemonHunter.mdx # Anti-Mage / Terrorblade style base
+Units\Orc\HeroBladeMaster\HeroBladeMaster.mdx # Juggernaut style base
+Units\Human\HeroMountainKing\HeroMountainKing.mdx # Zeus / dwarf caster style base
+Units\Human\HeroArchMage\HeroArchMage.mdx # Keeper/Chen-style mounted caster base
+Units\Human\HeroPaladin\HeroPaladin.mdx # Sven/Omniknight style armored hero base
+Units\Human\HeroBloodElf\HeroBloodElf.mdx # Lina / blood mage style base
+Units\Undead\HeroDeathKnight\HeroDeathKnight.mdx # Abaddon / death knight style base
+Units\Undead\HeroLich\HeroLich.mdx # Lich style base
+Units\Undead\HeroDreadLord\HeroDreadLord.mdx # Night Stalker / demon style base
+Units\Undead\HeroCryptLord\HeroCryptLord.mdx # Nyx / beetle hero style base
+Units\Orc\HeroFarSeer\HeroFarSeer.mdx # shaman caster style base
+Units\Orc\HeroTaurenChieftain\HeroTaurenChieftain.mdx # Earthshaker / Tauren style base
+Units\Orc\HeroShadowHunter\HeroShadowHunter.mdx # Witch Doctor / Shadow Shaman style base
+Units\NightElf\HeroMoonPriestess\HeroMoonPriestess.mdx # Mirana / mounted archer style base
+Units\NightElf\HeroKeeperoftheGrove\HeroKeeperoftheGrove.mdx # treant/keeper style base
+Units\NightElf\HeroWarden\HeroWarden.mdx # assassin style base
+Units\Creeps\HeroTinker\HeroTinker.mdx # Tinker style base
+Units\Creeps\Beastmaster\Beastmaster.mdx # Beastmaster style base
+Units\Creeps\HeroGoblinAlchemist\HeroGoblinAlchemist.mdx # Alchemist style base
+Units\Creeps\PandarenBrewmaster\PandarenBrewmaster.mdx # Brewmaster style base
